@@ -18,12 +18,12 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 用精炼的图形用户界面从头训练一个小字符级GPT。 | `Python` | `v1.0.0` | 2026-12-11 |
-| 2 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | 构建本地自动化规则以替代重复操作；完全在设备上运行且无需网络访问。 | `C#` | `v1.2.0` | 2026-12-06 |
-| 3 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
-| 4 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - 本地手势控制，使用自定义模型 | `Python` | `v1.0.0` | 2026-12-02 |
-| 5 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页 | `Python` | `v1.13.0` | 2026-11-28 |
-| 6 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-11-18 |
+| 1 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-12-15 |
+| 2 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 用精炼的图形用户界面从头训练一个小字符级GPT。 | `Python` | `v1.0.0` | 2026-12-11 |
+| 3 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | 构建本地自动化规则以替代重复操作；完全在设备上运行且无需网络访问。 | `C#` | `v1.2.0` | 2026-12-06 |
+| 4 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
+| 5 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - 本地手势控制，使用自定义模型 | `Python` | `v1.0.0` | 2026-12-02 |
+| 6 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页 | `Python` | `v1.13.0` | 2026-11-28 |
 | 7 | [corpus-canvas](https://github.com/alanchan20121201-prog/corpus-canvas) `MIT` | 资料画布 - 一份资料，多种画法。本地优先的思维导图，以语料库为事实来源。 | `JavaScript` | `1.5.8` | 2026-11-17 |
 | 8 | [Toolbox](https://github.com/alanchan20121201-prog/Toolbox) `MIT` | 这是一个多功能工具箱。 | `JavaScript` | `v1.0.6` | 2026-11-09 |
 | 9 | [CoreFactory](https://github.com/alanchan20121201-prog/CoreFactory) `MIT` | 用 AI 制作的游戏 | `C#` | `v0.4.0` | 2026-11-09 |
@@ -49,12 +49,12 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 從頭開始訓練一個字元層級的小GPT，搭配精煉的GUI。 | `Python` | `v1.0.0` | 2026-12-11 |
-| 2 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | 建立本地自動化規則以取代重複動作；完全在設備上運行，無網路存取。 | `C#` | `v1.2.0` | 2026-12-06 |
-| 3 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
-| 4 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - 本地手勢控制搭配自訂模型 | `Python` | `v1.0.0` | 2026-12-02 |
-| 5 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁 | `Python` | `v1.13.0` | 2026-11-28 |
-| 6 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-11-18 |
+| 1 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-12-15 |
+| 2 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 從頭開始訓練一個字元層級的小GPT，搭配精煉的GUI。 | `Python` | `v1.0.0` | 2026-12-11 |
+| 3 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | 建立本地自動化規則以取代重複動作；完全在設備上運行，無網路存取。 | `C#` | `v1.2.0` | 2026-12-06 |
+| 4 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
+| 5 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - 本地手勢控制搭配自訂模型 | `Python` | `v1.0.0` | 2026-12-02 |
+| 6 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁 | `Python` | `v1.13.0` | 2026-11-28 |
 | 7 | [corpus-canvas](https://github.com/alanchan20121201-prog/corpus-canvas) `MIT` | Corpus Canvas - 一份資料，多種畫法。Local-first mind mapping with a corpus as the source of truth. | `JavaScript` | `1.5.8` | 2026-11-17 |
 | 8 | [Toolbox](https://github.com/alanchan20121201-prog/Toolbox) `MIT` | 這是一個多功能工具箱。 | `JavaScript` | `v1.0.6` | 2026-11-09 |
 | 9 | [CoreFactory](https://github.com/alanchan20121201-prog/CoreFactory) `MIT` | 用 AI 製作的遊戲 | `C#` | `v0.4.0` | 2026-11-09 |
@@ -80,12 +80,12 @@ Self-built tools and experiments · All open source · 18 in total
 
 | # | Project | Description | Language | Version | Updated |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | Train a small character-level GPT from scratch with a polished GUI. | `Python` | `v1.0.0` | 2026-12-11 |
-| 2 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | Build local automation rules to replace repetitive actions; runs entirely on-device with no network access. | `C#` | `v1.2.0` | 2026-12-06 |
-| 3 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
-| 4 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - local gesture control with custom models | `Python` | `v1.0.0` | 2026-12-02 |
-| 5 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use | `Python` | `v1.13.0` | 2026-11-28 |
-| 6 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-11-18 |
+| 1 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-12-15 |
+| 2 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | Train a small character-level GPT from scratch with a polished GUI. | `Python` | `v1.0.0` | 2026-12-11 |
+| 3 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | Build local automation rules to replace repetitive actions; runs entirely on-device with no network access. | `C#` | `v1.2.0` | 2026-12-06 |
+| 4 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
+| 5 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - local gesture control with custom models | `Python` | `v1.0.0` | 2026-12-02 |
+| 6 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use | `Python` | `v1.13.0` | 2026-11-28 |
 | 7 | [corpus-canvas](https://github.com/alanchan20121201-prog/corpus-canvas) `MIT` | Corpus Canvas - One source, multiple ways to draw. Local-first mind mapping with a corpus as the source of truth. | `JavaScript` | `1.5.8` | 2026-11-17 |
 | 8 | [Toolbox](https://github.com/alanchan20121201-prog/Toolbox) `MIT` | This is a versatile toolbox. | `JavaScript` | `v1.0.6` | 2026-11-09 |
 | 9 | [CoreFactory](https://github.com/alanchan20121201-prog/CoreFactory) `MIT` | A game built with AI | `C#` | `v0.4.0` | 2026-11-09 |
@@ -111,12 +111,12 @@ Self-built tools and experiments · All open source · 18 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 小さな文字レベルのGPTをきれいなGUIでゼロから訓練する | `Python` | `v1.0.0` | 2026-12-11 |
-| 2 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。 | `C#` | `v1.2.0` | 2026-12-06 |
-| 3 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
-| 4 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - カスタムモデルを用いたローカルなジェスチャー制御 | `Python` | `v1.0.0` | 2026-12-02 |
-| 5 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ | `Python` | `v1.13.0` | 2026-11-28 |
-| 6 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-11-18 |
+| 1 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-12-15 |
+| 2 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 小さな文字レベルのGPTをきれいなGUIでゼロから訓練する | `Python` | `v1.0.0` | 2026-12-11 |
+| 3 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。 | `C#` | `v1.2.0` | 2026-12-06 |
+| 4 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
+| 5 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - カスタムモデルを用いたローカルなジェスチャー制御 | `Python` | `v1.0.0` | 2026-12-02 |
+| 6 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ | `Python` | `v1.13.0` | 2026-11-28 |
 | 7 | [corpus-canvas](https://github.com/alanchan20121201-prog/corpus-canvas) `MIT` | Corpus Canvas - 一つの資料、複数の表現方法。ローカルファーストのマインドマップで、コーパスを真実の源とする。 | `JavaScript` | `1.5.8` | 2026-11-17 |
 | 8 | [Toolbox](https://github.com/alanchan20121201-prog/Toolbox) `MIT` | これは多用途のツールボックスです。 | `JavaScript` | `v1.0.6` | 2026-11-09 |
 | 9 | [CoreFactory](https://github.com/alanchan20121201-prog/CoreFactory) `MIT` | AI を使って制作したゲーム | `C#` | `v0.4.0` | 2026-11-09 |
