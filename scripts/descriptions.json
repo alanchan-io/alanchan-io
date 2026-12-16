@@ -114,5 +114,13 @@
     "ja": "小さな文字レベルのGPTをきれいなGUIでゼロから訓練する",
     "_source": "Train a small character-level GPT from scratch with a polished GUI. 从零训练小型语言模型，图形界面，支持 AI 蒸馏与外部调用。",
     "_draft": true
+  },
+  "bitstudy": {
+    "zh-cn": "位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。",
+    "zh-tw": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
+    "en": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
+    "ja": "位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。",
+    "_source": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
+    "_draft": true
   }
 }
