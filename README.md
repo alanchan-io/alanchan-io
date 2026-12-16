@@ -18,7 +18,7 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | — | `Astro` | — | 2026-12-16 |
+| 1 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | 位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。 | `Astro` | `v3.10` | 2026-12-16 |
 | 2 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 用精炼的图形用户界面从头训练一个小字符级GPT。 | `Python` | `v1.0.0` | 2026-12-11 |
 | 3 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | 构建本地自动化规则以替代重复操作；完全在设备上运行且无需网络访问。 | `C#` | `v1.2.0` | 2026-12-06 |
 | 4 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
@@ -49,7 +49,7 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | — | `Astro` | — | 2026-12-16 |
+| 1 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | 位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。 | `Astro` | `v3.10` | 2026-12-16 |
 | 2 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 從頭開始訓練一個字元層級的小GPT，搭配精煉的GUI。 | `Python` | `v1.0.0` | 2026-12-11 |
 | 3 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | 建立本地自動化規則以取代重複動作；完全在設備上運行，無網路存取。 | `C#` | `v1.2.0` | 2026-12-06 |
 | 4 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
@@ -80,7 +80,7 @@ Self-built tools and experiments · All open source · 18 in total
 
 | # | Project | Description | Language | Version | Updated |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | — | `Astro` | — | 2026-12-16 |
+| 1 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | 位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。 | `Astro` | `v3.10` | 2026-12-16 |
 | 2 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | Train a small character-level GPT from scratch with a polished GUI. | `Python` | `v1.0.0` | 2026-12-11 |
 | 3 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | Build local automation rules to replace repetitive actions; runs entirely on-device with no network access. | `C#` | `v1.2.0` | 2026-12-06 |
 | 4 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
@@ -111,7 +111,7 @@ Self-built tools and experiments · All open source · 18 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | — | `Astro` | — | 2026-12-16 |
+| 1 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | 位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。 | `Astro` | `v3.10` | 2026-12-16 |
 | 2 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 小さな文字レベルのGPTをきれいなGUIでゼロから訓練する | `Python` | `v1.0.0` | 2026-12-11 |
 | 3 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。 | `C#` | `v1.2.0` | 2026-12-06 |
 | 4 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
