@@ -18,7 +18,7 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [LocalMetaClean](https://github.com/alanchan20121201-prog/LocalMetaClean) | Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; | — | — | 2026-12-17 |
+| 1 | [LocalMetaClean](https://github.com/alanchan20121201-prog/LocalMetaClean) `MIT` | Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; | `Python` | `v0.2.0` | 2026-12-17 |
 | 2 | [LocalPicPress](https://github.com/alanchan20121201-prog/LocalPicPress) `MIT` | — | `Python` | — | 2026-12-17 |
 | 3 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | 位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。 | `Astro` | `v3.10` | 2026-12-17 |
 | 4 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 用精炼的图形用户界面从头训练一个小字符级GPT。 | `Python` | `v1.0.0` | 2026-12-11 |
@@ -51,7 +51,7 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [LocalMetaClean](https://github.com/alanchan20121201-prog/LocalMetaClean) | Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; | — | — | 2026-12-17 |
+| 1 | [LocalMetaClean](https://github.com/alanchan20121201-prog/LocalMetaClean) `MIT` | Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; | `Python` | `v0.2.0` | 2026-12-17 |
 | 2 | [LocalPicPress](https://github.com/alanchan20121201-prog/LocalPicPress) `MIT` | — | `Python` | — | 2026-12-17 |
 | 3 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | 位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。 | `Astro` | `v3.10` | 2026-12-17 |
 | 4 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 從頭開始訓練一個字元層級的小GPT，搭配精煉的GUI。 | `Python` | `v1.0.0` | 2026-12-11 |
@@ -84,7 +84,7 @@ Self-built tools and experiments · All open source · 20 in total
 
 | # | Project | Description | Language | Version | Updated |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [LocalMetaClean](https://github.com/alanchan20121201-prog/LocalMetaClean) | Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; | — | — | 2026-12-17 |
+| 1 | [LocalMetaClean](https://github.com/alanchan20121201-prog/LocalMetaClean) `MIT` | Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; | `Python` | `v0.2.0` | 2026-12-17 |
 | 2 | [LocalPicPress](https://github.com/alanchan20121201-prog/LocalPicPress) `MIT` | — | `Python` | — | 2026-12-17 |
 | 3 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4. | `Astro` | `v3.10` | 2026-12-17 |
 | 4 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | Train a small character-level GPT from scratch with a polished GUI. | `Python` | `v1.0.0` | 2026-12-11 |
@@ -117,7 +117,7 @@ Self-built tools and experiments · All open source · 20 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [LocalMetaClean](https://github.com/alanchan20121201-prog/LocalMetaClean) | Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; | — | — | 2026-12-17 |
+| 1 | [LocalMetaClean](https://github.com/alanchan20121201-prog/LocalMetaClean) `MIT` | Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; | `Python` | `v0.2.0` | 2026-12-17 |
 | 2 | [LocalPicPress](https://github.com/alanchan20121201-prog/LocalPicPress) `MIT` | — | `Python` | — | 2026-12-17 |
 | 3 | [bitstudy](https://github.com/alanchan20121201-prog/bitstudy) | 位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。 | `Astro` | `v3.10` | 2026-12-17 |
 | 4 | [ModelWorkbench](https://github.com/alanchan20121201-prog/ModelWorkbench) `MIT` | 小さな文字レベルのGPTをきれいなGUIでゼロから訓練する | `Python` | `v1.0.0` | 2026-12-11 |
