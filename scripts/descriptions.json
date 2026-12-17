@@ -122,5 +122,13 @@
     "ja": "位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。",
     "_source": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
     "_draft": true
+  },
+  "LocalMetaClean": {
+    "zh-cn": "本地仅限元数据检查器和清理器，用于JPG、PNG、WebP和PDF文件。Python CLI + Tkinter GUI；无网络访问，无遥测。",
+    "zh-tw": "本地僅用元数据檢視器與清理工具，用於 JPG、PNG、WebP 與 PDF 檔案。Python CLI + Tkinter GUI；無網路存取，無遙測。",
+    "en": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+    "ja": "JPG, PNG, WebP, PDFファイル用のローカル専用メタデータインスペクターとクリーンナップツール。Python CLI + Tkinter GUI；ネットワークアクセスなし、テレメトリなし。",
+    "_source": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+    "_draft": true
   }
 }
