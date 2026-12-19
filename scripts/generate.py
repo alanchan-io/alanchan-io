@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import i18n  # noqa: E402
 
-USERNAME = "alanchan20121201-prog"
+USERNAME = "alanchan-io"
 OUT_FILE = "README.md"
 
 # 这些仓库不上榜：profile 仓库自身、以及其他你不想展示的
