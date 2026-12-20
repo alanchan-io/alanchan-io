@@ -18,16 +18,16 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) | — | `Python` | — | 2026-12-21 |
-| 2 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) | — | — | — | 2026-12-21 |
-| 3 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) | — | `Python` | — | 2026-12-21 |
-| 4 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) | — | `Python` | — | 2026-12-21 |
-| 5 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) | — | `Python` | — | 2026-12-21 |
-| 6 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) | — | `Python` | — | 2026-12-21 |
-| 7 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) | — | `Python` | — | 2026-12-21 |
-| 8 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) | — | `Python` | — | 2026-12-21 |
-| 9 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) | — | `Python` | — | 2026-12-21 |
-| 10 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) `MIT` | 可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为81.6%。 | `Python` | — | 2026-12-21 |
+| 1 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) `MIT` | 可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为81.6%。 | `Python` | — | 2026-12-21 |
+| 2 | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) | — | `Python` | — | 2026-12-21 |
+| 3 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) | — | `Python` | — | 2026-12-21 |
+| 4 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) | — | — | — | 2026-12-21 |
+| 5 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) | — | `Python` | — | 2026-12-21 |
+| 6 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) | — | `Python` | — | 2026-12-21 |
+| 7 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) | — | `Python` | — | 2026-12-21 |
+| 8 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) | — | `Python` | — | 2026-12-21 |
+| 9 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) | — | `Python` | — | 2026-12-21 |
+| 10 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) | — | `Python` | — | 2026-12-21 |
 | 11 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
 | 12 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 无边框透明悬浮的倒计时／秒表／番茄钟，四种显示模式、四语言、内置更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 13 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页 | `Python` | `v1.13.0` | 2026-12-19 |
@@ -65,16 +65,16 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) | — | `Python` | — | 2026-12-21 |
-| 2 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) | — | — | — | 2026-12-21 |
-| 3 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) | — | `Python` | — | 2026-12-21 |
-| 4 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) | — | `Python` | — | 2026-12-21 |
-| 5 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) | — | `Python` | — | 2026-12-21 |
-| 6 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) | — | `Python` | — | 2026-12-21 |
-| 7 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) | — | `Python` | — | 2026-12-21 |
-| 8 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) | — | `Python` | — | 2026-12-21 |
-| 9 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) | — | `Python` | — | 2026-12-21 |
-| 10 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) `MIT` | 可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留81.6%細節 (9330原子)。 | `Python` | — | 2026-12-21 |
+| 1 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) `MIT` | 可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留81.6%細節 (9330原子)。 | `Python` | — | 2026-12-21 |
+| 2 | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) | — | `Python` | — | 2026-12-21 |
+| 3 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) | — | `Python` | — | 2026-12-21 |
+| 4 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) | — | — | — | 2026-12-21 |
+| 5 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) | — | `Python` | — | 2026-12-21 |
+| 6 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) | — | `Python` | — | 2026-12-21 |
+| 7 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) | — | `Python` | — | 2026-12-21 |
+| 8 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) | — | `Python` | — | 2026-12-21 |
+| 9 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) | — | `Python` | — | 2026-12-21 |
+| 10 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) | — | `Python` | — | 2026-12-21 |
 | 11 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
 | 12 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 無邊框透明懸浮的倒數計時／碼錶／番茄鐘，四種顯示模式、四語言、內建更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 13 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁 | `Python` | `v1.13.0` | 2026-12-19 |
@@ -112,16 +112,16 @@ Self-built tools and experiments · All open source · 34 in total
 
 | # | Project | Description | Language | Version | Updated |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) | — | `Python` | — | 2026-12-21 |
-| 2 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) | — | — | — | 2026-12-21 |
-| 3 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) | — | `Python` | — | 2026-12-21 |
-| 4 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) | — | `Python` | — | 2026-12-21 |
-| 5 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) | — | `Python` | — | 2026-12-21 |
-| 6 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) | — | `Python` | — | 2026-12-21 |
-| 7 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) | — | `Python` | — | 2026-12-21 |
-| 8 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) | — | `Python` | — | 2026-12-21 |
-| 9 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) | — | `Python` | — | 2026-12-21 |
-| 10 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms). | `Python` | — | 2026-12-21 |
+| 1 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms). | `Python` | — | 2026-12-21 |
+| 2 | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) | — | `Python` | — | 2026-12-21 |
+| 3 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) | — | `Python` | — | 2026-12-21 |
+| 4 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) | — | — | — | 2026-12-21 |
+| 5 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) | — | `Python` | — | 2026-12-21 |
+| 6 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) | — | `Python` | — | 2026-12-21 |
+| 7 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) | — | `Python` | — | 2026-12-21 |
+| 8 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) | — | `Python` | — | 2026-12-21 |
+| 9 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) | — | `Python` | — | 2026-12-21 |
+| 10 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) | — | `Python` | — | 2026-12-21 |
 | 11 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
 | 12 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | Frameless transparent floating countdown / stopwatch / Pomodoro timer. Four display modes, four languages, in-app updates | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 13 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use | `Python` | `v1.13.0` | 2026-12-19 |
@@ -159,16 +159,16 @@ Self-built tools and experiments · All open source · 34 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) | — | `Python` | — | 2026-12-21 |
-| 2 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) | — | — | — | 2026-12-21 |
-| 3 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) | — | `Python` | — | 2026-12-21 |
-| 4 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) | — | `Python` | — | 2026-12-21 |
-| 5 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) | — | `Python` | — | 2026-12-21 |
-| 6 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) | — | `Python` | — | 2026-12-21 |
-| 7 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) | — | `Python` | — | 2026-12-21 |
-| 8 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) | — | `Python` | — | 2026-12-21 |
-| 9 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) | — | `Python` | — | 2026-12-21 |
-| 10 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) `MIT` | 検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データで81.6%の詳細保持率 (9330 atoms) | `Python` | — | 2026-12-21 |
+| 1 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) `MIT` | 検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データで81.6%の詳細保持率 (9330 atoms) | `Python` | — | 2026-12-21 |
+| 2 | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) | — | `Python` | — | 2026-12-21 |
+| 3 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) | — | `Python` | — | 2026-12-21 |
+| 4 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) | — | — | — | 2026-12-21 |
+| 5 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) | — | `Python` | — | 2026-12-21 |
+| 6 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) | — | `Python` | — | 2026-12-21 |
+| 7 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) | — | `Python` | — | 2026-12-21 |
+| 8 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) | — | `Python` | — | 2026-12-21 |
+| 9 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) | — | `Python` | — | 2026-12-21 |
+| 10 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) | — | `Python` | — | 2026-12-21 |
 | 11 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
 | 12 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 枠なし・透明のフローティング式カウントダウン／ストップウォッチ／ポモドーロ。4 表示モード、4 言語、アプリ内更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 13 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ | `Python` | `v1.13.0` | 2026-12-19 |
