@@ -18,7 +18,7 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
+| 1 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — 零依赖 WebGPU 混合光栅+路径追踪 3D渲染库 | `JavaScript` | — | 2026-12-20 |
 | 2 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 无边框透明悬浮的倒计时／秒表／番茄钟，四种显示模式、四语言、内置更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 3 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页 | `Python` | `v1.13.0` | 2026-12-19 |
 | 4 | [corpus-canvas](https://github.com/alanchan-io/corpus-canvas) `MIT` | 资料画布 - 一份资料，多种画法。本地优先的思维导图，以语料库为事实来源。 | `JavaScript` | `1.5.8` | 2026-12-19 |
@@ -55,7 +55,7 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
+| 1 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — 零依賴性 WebGPU 混合光栅 + 路徑追蹤 3D繪圖庫 | `JavaScript` | — | 2026-12-20 |
 | 2 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 無邊框透明懸浮的倒數計時／碼錶／番茄鐘，四種顯示模式、四語言、內建更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 3 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁 | `Python` | `v1.13.0` | 2026-12-19 |
 | 4 | [corpus-canvas](https://github.com/alanchan-io/corpus-canvas) `MIT` | Corpus Canvas - 一份資料，多種畫法。Local-first mind mapping with a corpus as the source of truth. | `JavaScript` | `1.5.8` | 2026-12-19 |
@@ -129,7 +129,7 @@ Self-built tools and experiments · All open source · 24 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
+| 1 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — ゼロ依存性WebGPUハイブリッドレイジング + パストラッシング3Dレンダリングライブラリ | `JavaScript` | — | 2026-12-20 |
 | 2 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 枠なし・透明のフローティング式カウントダウン／ストップウォッチ／ポモドーロ。4 表示モード、4 言語、アプリ内更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 3 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ | `Python` | `v1.13.0` | 2026-12-19 |
 | 4 | [corpus-canvas](https://github.com/alanchan-io/corpus-canvas) `MIT` | Corpus Canvas - 一つの資料、複数の表現方法。ローカルファーストのマインドマップで、コーパスを真実の源とする。 | `JavaScript` | `1.5.8` | 2026-12-19 |
