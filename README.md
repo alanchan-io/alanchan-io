@@ -18,7 +18,7 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [context-compress](https://github.com/alanchan-io/context-compress) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `Rust` | — | 2026-12-20 |
+| 1 | [context-compress](https://github.com/alanchan-io/context-compress) `MIT` | 为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留81.6%的细节（9330个原子）。 | `Python` | — | 2026-12-21 |
 | 2 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — 零依赖 WebGPU 混合光栅+路径追踪 3D渲染库 | `JavaScript` | — | 2026-12-20 |
 | 3 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 无边框透明悬浮的倒计时／秒表／番茄钟，四种显示模式、四语言、内置更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 4 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页 | `Python` | `v1.13.0` | 2026-12-19 |
@@ -56,7 +56,7 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [context-compress](https://github.com/alanchan-io/context-compress) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `Rust` | — | 2026-12-20 |
+| 1 | [context-compress](https://github.com/alanchan-io/context-compress) `MIT` | 可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上81.6%細節保留 (9330原子)。 | `Python` | — | 2026-12-21 |
 | 2 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — 零依賴性 WebGPU 混合光栅 + 路徑追蹤 3D繪圖庫 | `JavaScript` | — | 2026-12-20 |
 | 3 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 無邊框透明懸浮的倒數計時／碼錶／番茄鐘，四種顯示模式、四語言、內建更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 4 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁 | `Python` | `v1.13.0` | 2026-12-19 |
@@ -94,7 +94,7 @@ Self-built tools and experiments · All open source · 25 in total
 
 | # | Project | Description | Language | Version | Updated |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [context-compress](https://github.com/alanchan-io/context-compress) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `Rust` | — | 2026-12-20 |
+| 1 | [context-compress](https://github.com/alanchan-io/context-compress) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms). | `Python` | — | 2026-12-21 |
 | 2 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
 | 3 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | Frameless transparent floating countdown / stopwatch / Pomodoro timer. Four display modes, four languages, in-app updates | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 4 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use | `Python` | `v1.13.0` | 2026-12-19 |
@@ -132,7 +132,7 @@ Self-built tools and experiments · All open source · 25 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [context-compress](https://github.com/alanchan-io/context-compress) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `Rust` | — | 2026-12-20 |
+| 1 | [context-compress](https://github.com/alanchan-io/context-compress) `MIT` | AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上で81.6%の詳細保持率 (9330 atoms) | `Python` | — | 2026-12-21 |
 | 2 | [PrismRT](https://github.com/alanchan-io/PrismRT) | PrismRT — ゼロ依存性WebGPUハイブリッドレイジング + パストラッシング3Dレンダリングライブラリ | `JavaScript` | — | 2026-12-20 |
 | 3 | [nanotimer](https://github.com/alanchan-io/nanotimer) `MIT` | 枠なし・透明のフローティング式カウントダウン／ストップウォッチ／ポモドーロ。4 表示モード、4 言語、アプリ内更新 | `JavaScript` | `v1.1.8` | 2026-12-19 |
 | 4 | [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo) | 日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ | `Python` | `v1.13.0` | 2026-12-19 |

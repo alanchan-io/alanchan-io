@@ -138,5 +138,13 @@
     "ja": "PrismRT — ゼロ依存性WebGPUハイブリッドレイジング + パストラッシング3Dレンダリングライブラリ",
     "_source": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
     "_draft": true
+  },
+  "context-compress": {
+    "zh-cn": "为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留81.6%的细节（9330个原子）。",
+    "zh-tw": "可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上81.6%細節保留 (9330原子)。",
+    "en": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+    "ja": "AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上で81.6%の詳細保持率 (9330 atoms)",
+    "_source": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+    "_draft": true
   }
 }
