@@ -163,11 +163,11 @@
     "_source": "Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI"
   },
   "axima-agent-flux": {
-    "zh-cn": "可验证的零模型上下文压缩 — 在 Compact-Bench 官方数据上保留 默认配置下 40.6% 细节（实测 3786/9330）（9330 个原子）",
-    "zh-tw": "可驗證的零模型脈絡壓縮 — 在 Compact-Bench 官方資料上保留 默認配置下 40.6% 細節（實測 3786/9330）（9330 個原子）",
-    "en": "Verifiable zero-model context compression — 40.6% detail under default config (measured 3786/9330) retention on Compact-Bench official data (9330 atoms)",
-    "ja": "検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データで デフォルト設定で 40.6% の詳細（実測 3786/9330）を保持（9330 アトム）",
-    "_source": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms)."
+    "zh-cn": "可验证的零模型上下文压缩 — Compact-Bench 官方数据默认配置下实测 40.6% 细节保留（3786/9330，可复现）",
+    "zh-tw": "可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 40.6% 細節保留（3786/9330，可復現）",
+    "en": "Verifiable zero-model context compression — 40.6% detail retention on Compact-Bench under default config (measured 3786/9330, reproducible)",
+    "ja": "検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 40.6% の詳細を保持（3786/9330、再現可能）",
+    "_source": "Verifiable zero-model context compression for AI agents. 40.6% detail retention on Compact-Bench under default config (measured 3786/9330, reproducible)."
   },
   "axima-agent-spec": {
     "zh-cn": "跨语言规格书 — 纯文档零代码，定义 Axima 系列的行为契约",
