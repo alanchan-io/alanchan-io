@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/logo.png" width="180" alt="AXIMA logo" />
+# Alan
 
-# AXIMA
-
-AXIMA · 开源系列
+Open-source developer · lightweight, reliable, verifiable tools
 
 <a href="#user-content-zh-cn">简体中文</a> · <a href="#user-content-zh-tw">繁體中文</a> · <a href="#user-content-en">English</a> · <a href="#user-content-ja">日本語</a>
 
@@ -16,11 +14,13 @@ AXIMA · 开源系列
 
 ## 简体中文
 
-你好，我是 Alan，一名独立开发者。
+你好，我是 Alan，一名独立开发者，已开源 **59 个原创项目**。
 
-我热爱开源，专注构建**轻量、可靠、可验证**的工具——从 AI Agent 框架、上下文压缩技术，到 WebGPU 渲染与各种本地优先的小工具。AXIMA 是我维护的开源系列，全部免费、开放源代码。
+我的兴趣横跨三条主线：**AI Agent 与可验证上下文压缩**（Python）、**WebGPU 实时图形渲染**（JavaScript + WGSL，零依赖的路径追踪、后处理、程序化几何与材质），以及**本地优先的桌面与网页工具**（C# / C / Python / TypeScript / Astro）——从 Windows 小工具、剪贴板与文件管理，到日语学习、电子书库与中英翻译。
 
-### 代表项目
+我偏爱**零依赖、可离线、多语言界面（简中 / 繁中 / 英 / 日）**的设计，相信工具应当轻量、可靠、可验证。下面是我维护的 **AXIMA 开源系列**（全部免费、开放源代码）；除此之外还有不少独立小工具，欢迎查看我的全部仓库。
+
+### <img src="assets/logo.png" width="28" alt="AXIMA" /> AXIMA 开源系列
 
 ### [axima-agent](https://github.com/alanchan-io/axima-agent)
 
@@ -48,11 +48,13 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 ## 繁體中文
 
-你好，我是 Alan，一名獨立開發者。
+你好，我是 Alan，一名獨立開發者，已開源 **59 個原創專案**。
 
-我熱愛開源，專注打造**輕量、可靠、可驗證**的工具——從 AI Agent 框架、脈絡壓縮技術，到 WebGPU 渲染與各種本機優先的小工具。AXIMA 是我維護的開源系列，全部免費、開放原始碼。
+我的興趣橫跨三條主線：**AI Agent 與可驗證脈絡壓縮**（Python）、**WebGPU 即時圖形渲染**（JavaScript + WGSL，零依賴的路徑追蹤、後處理、程序化幾何與材質），以及**本機優先的桌面與網頁工具**（C# / C / Python / TypeScript / Astro）——從 Windows 小工具、剪貼簿與檔案管理，到日語學習、電子書庫與中英翻譯。
 
-### 代表專案
+我偏愛**零依賴、可離線、多語言介面（簡中 / 繁中 / 英 / 日）**的設計，相信工具應當輕量、可靠、可驗證。以下是我維護的 **AXIMA 開源系列**（全部免費、開放原始碼）；除此之外還有不少獨立小工具，歡迎查看我的全部倉庫。
+
+### <img src="assets/logo.png" width="28" alt="AXIMA" /> AXIMA 開源系列
 
 ### [axima-agent](https://github.com/alanchan-io/axima-agent)
 
@@ -80,11 +82,13 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 ## English
 
-Hi, I'm Alan — an independent developer.
+Hi, I'm Alan — an independent developer with **59 original open-source projects**.
 
-I love open source and focus on building **lightweight, reliable, verifiable** tools — from AI agent frameworks and context-compression tech to WebGPU rendering and local-first utilities. AXIMA is the open-source series I maintain: all free, all open source.
+My work spans three threads: **AI agents and verifiable context compression** (Python), **real-time WebGPU graphics** (JavaScript + WGSL — zero-dependency path tracing, post-processing, procedural geometry and materials), and **local-first desktop & web tools** (C# / C / Python / TypeScript / Astro) — from Windows utilities and clipboard/file management to Japanese study, an e-book library and bilingual translation.
 
-### Featured Projects
+I favour **zero-dependency, offline-capable, multi-language (Simplified Chinese / Traditional Chinese / English / Japanese)** designs, and believe tools should be lightweight, reliable and verifiable. Below are the **AXIMA open-source series** I maintain (all free, all open source) — plus plenty of standalone utilities, so feel free to browse all my repos.
+
+### <img src="assets/logo.png" width="28" alt="AXIMA" /> AXIMA open-source series
 
 ### [axima-agent](https://github.com/alanchan-io/axima-agent)
 
@@ -112,11 +116,13 @@ Cross-language specification — docs only, zero code, defining the behavioral c
 
 ## 日本語
 
-こんにちは、Alan です。個人開発者です。
+こんにちは、Alan です。個人開発者で、**59 のオリジナル・オープンソースプロジェクト**を公開しています。
 
-オープンソースが大好きで、**軽量で信頼でき、検証可能**なツールづくりに力を入れています——AI エージェント基盤やコンテキスト圧縮技術から、WebGPU レンダリング、ローカルファーストな小道具まで。AXIMA は私が保守するオープンソース・シリーズで、すべて無料・オープンソースです。
+関心は三つの軸に広がっています。**AI エージェントと検証可能なコンテキスト圧縮**（Python）、**リアルタイム WebGPU グラフィックス**（JavaScript + WGSL — 依存ゼロのパストレーシング、ポストエフェクト、手続き型ジオメトリとマテリアル）、そして**ローカルファーストなデスクトップ／Web ツール**（C# / C / Python / TypeScript / Astro）——Windows ユーティリティやクリップボード・ファイル管理から、日本語学習、電子書庫、日英翻訳まで。
 
-### 注目プロジェクト
+**依存ゼロ・オフライン対応・多言語 UI（簡体字／繁体字／英語／日本語）**の設計を好み、ツールは軽量で信頼でき、検証可能であるべきだと考えています。以下は私が保守する **AXIMA オープンソース・シリーズ**（すべて無料・オープンソース）です。そのほかにも多くの独立ツールがありますので、全リポジトリもご覧ください。
+
+### <img src="assets/logo.png" width="28" alt="AXIMA" /> AXIMA オープンソース・シリーズ
 
 ### [axima-agent](https://github.com/alanchan-io/axima-agent)
 
