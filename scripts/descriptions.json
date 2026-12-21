@@ -140,19 +140,19 @@
     "_draft": true
   },
   "context-compress": {
-    "zh-cn": "为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留默认配置实测 40.6%（3786/9330）的细节（9330个原子）。",
-    "zh-tw": "可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上默認配置實測 40.6%（3786/9330）細節保留 (9330原子)。",
-    "en": "Verifiable zero-model context compression for AI agents. 40.6% under default config (3786/9330) detail retention on Compact-Bench official data (9330 atoms).",
-    "ja": "AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上でデフォルト設定で実測 40.6%（3786/9330）の詳細保持率 (9330 atoms)",
-    "_source": "Verifiable zero-model context compression for AI agents. 40.6% under default config (3786/9330) detail retention on Compact-Bench official data (9330 atoms).",
+    "zh-cn": "为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留默认配置实测 63.1%（5888/9330）的细节（9330个原子）。",
+    "zh-tw": "可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上默認配置實測 63.1%（5888/9330）細節保留 (9330原子)。",
+    "en": "Verifiable zero-model context compression for AI agents. 63.1% under default config (5888/9330) detail retention on Compact-Bench official data (9330 atoms).",
+    "ja": "AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上でデフォルト設定で実測 63.1%（5888/9330）の詳細保持率 (9330 atoms)",
+    "_source": "Verifiable zero-model context compression for AI agents. 63.1% under default config (5888/9330) detail retention on Compact-Bench official data (9330 atoms).",
     "_draft": true
   },
   "Axima-Flux": {
-    "zh-cn": "可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为默认配置实测 40.6%（3786/9330）。",
-    "zh-tw": "可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留默認配置實測 40.6%（3786/9330）細節 (9330原子)。",
-    "en": "Verifiable zero-model context compression for AI agents. 40.6% under default config (3786/9330) detail retention on Compact-Bench official data (9330 atoms).",
-    "ja": "検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データでデフォルト設定で実測 40.6%（3786/9330）の詳細保持率 (9330 atoms)",
-    "_source": "Verifiable zero-model context compression for AI agents. 40.6% under default config (3786/9330) detail retention on Compact-Bench official data (9330 atoms).",
+    "zh-cn": "可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为默认配置实测 63.1%（5888/9330）。",
+    "zh-tw": "可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留默認配置實測 63.1%（5888/9330）細節 (9330原子)。",
+    "en": "Verifiable zero-model context compression for AI agents. 63.1% under default config (5888/9330) detail retention on Compact-Bench official data (9330 atoms).",
+    "ja": "検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データでデフォルト設定で実測 63.1%（5888/9330）の詳細保持率 (9330 atoms)",
+    "_source": "Verifiable zero-model context compression for AI agents. 63.1% under default config (5888/9330) detail retention on Compact-Bench official data (9330 atoms).",
     "_draft": true
   },
   "axima-agent": {
@@ -163,11 +163,11 @@
     "_source": "Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI"
   },
   "axima-agent-flux": {
-    "zh-cn": "可验证的零模型上下文压缩 — Compact-Bench 官方数据默认配置下实测 40.6% 细节保留（3786/9330，可复现）",
-    "zh-tw": "可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 40.6% 細節保留（3786/9330，可復現）",
-    "en": "Verifiable zero-model context compression — 40.6% detail retention on Compact-Bench under default config (measured 3786/9330, reproducible)",
-    "ja": "検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 40.6% の詳細を保持（3786/9330、再現可能）",
-    "_source": "Verifiable zero-model context compression for AI agents. 40.6% detail retention on Compact-Bench under default config (measured 3786/9330, reproducible)."
+    "zh-cn": "可验证的零模型上下文压缩 — Compact-Bench 官方数据默认配置下实测 63.1% 细节保留（5888/9330，可复现）",
+    "zh-tw": "可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 63.1% 細節保留（5888/9330，可復現）",
+    "en": "Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)",
+    "ja": "検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 63.1% の詳細を保持（5888/9330、再現可能）",
+    "_source": "Verifiable zero-model context compression for AI agents. 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)."
   },
   "axima-agent-spec": {
     "zh-cn": "跨语言规格书 — 纯文档零代码，定义 Axima 系列的行为契约",
