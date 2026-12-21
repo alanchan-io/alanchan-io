@@ -18,17 +18,17 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) `MIT` | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-21 |
-| 2 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) `MIT` | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
-| 3 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) `MIT` | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
-| 4 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) `MIT` | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
-| 5 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) `MIT` | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
-| 6 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) `MIT` | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
-| 7 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) `MIT` | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 8 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) `MIT` | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
-| 9 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) `MIT` | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
-| 10 | [axima-agent](https://github.com/alanchan-io/axima-agent) `MIT` | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
-| 11 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 1 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) `MIT` | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | `v0.1.0` | 2026-12-21 |
+| 2 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | `v0.1.0` | 2026-12-21 |
+| 3 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) `MIT` | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | `v0.1.0` | 2026-12-21 |
+| 4 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) `MIT` | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | `v0.1.0` | 2026-12-21 |
+| 5 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) `MIT` | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | `v0.1.0` | 2026-12-21 |
+| 6 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) `MIT` | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | `v0.1.0` | 2026-12-21 |
+| 7 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) `MIT` | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | `v0.1.0` | 2026-12-21 |
+| 8 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) `MIT` | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | `v0.1.0` | 2026-12-21 |
+| 9 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) `MIT` | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | `v0.1.0` | 2026-12-21 |
+| 10 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) `MIT` | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | `v0.1.0` | 2026-12-21 |
+| 11 | [axima-agent](https://github.com/alanchan-io/axima-agent) `MIT` | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | `v0.1.0` | 2026-12-21 |
 | 12 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
 | 13 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
 | 14 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
@@ -88,17 +88,17 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) `MIT` | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-21 |
-| 2 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) `MIT` | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
-| 3 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) `MIT` | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
-| 4 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) `MIT` | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
-| 5 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) `MIT` | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
-| 6 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) `MIT` | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
-| 7 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) `MIT` | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 8 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) `MIT` | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
-| 9 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) `MIT` | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
-| 10 | [axima-agent](https://github.com/alanchan-io/axima-agent) `MIT` | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
-| 11 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 1 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) `MIT` | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | `v0.1.0` | 2026-12-21 |
+| 2 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | `v0.1.0` | 2026-12-21 |
+| 3 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) `MIT` | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | `v0.1.0` | 2026-12-21 |
+| 4 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) `MIT` | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | `v0.1.0` | 2026-12-21 |
+| 5 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) `MIT` | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | `v0.1.0` | 2026-12-21 |
+| 6 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) `MIT` | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | `v0.1.0` | 2026-12-21 |
+| 7 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) `MIT` | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | `v0.1.0` | 2026-12-21 |
+| 8 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) `MIT` | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | `v0.1.0` | 2026-12-21 |
+| 9 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) `MIT` | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | `v0.1.0` | 2026-12-21 |
+| 10 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) `MIT` | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | `v0.1.0` | 2026-12-21 |
+| 11 | [axima-agent](https://github.com/alanchan-io/axima-agent) `MIT` | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | `v0.1.0` | 2026-12-21 |
 | 12 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
 | 13 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
 | 14 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
@@ -158,17 +158,17 @@ Self-built tools and experiments · All open source · 57 in total
 
 | # | Project | Description | Language | Version | Updated |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) `MIT` | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-21 |
-| 2 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) `MIT` | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
-| 3 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) `MIT` | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
-| 4 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) `MIT` | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
-| 5 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) `MIT` | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
-| 6 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) `MIT` | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
-| 7 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) `MIT` | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 8 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) `MIT` | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
-| 9 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) `MIT` | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
-| 10 | [axima-agent](https://github.com/alanchan-io/axima-agent) `MIT` | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
-| 11 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 1 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) `MIT` | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | `v0.1.0` | 2026-12-21 |
+| 2 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | `v0.1.0` | 2026-12-21 |
+| 3 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) `MIT` | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | `v0.1.0` | 2026-12-21 |
+| 4 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) `MIT` | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | `v0.1.0` | 2026-12-21 |
+| 5 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) `MIT` | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | `v0.1.0` | 2026-12-21 |
+| 6 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) `MIT` | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | `v0.1.0` | 2026-12-21 |
+| 7 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) `MIT` | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | `v0.1.0` | 2026-12-21 |
+| 8 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) `MIT` | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | `v0.1.0` | 2026-12-21 |
+| 9 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) `MIT` | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | `v0.1.0` | 2026-12-21 |
+| 10 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) `MIT` | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | `v0.1.0` | 2026-12-21 |
+| 11 | [axima-agent](https://github.com/alanchan-io/axima-agent) `MIT` | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | `v0.1.0` | 2026-12-21 |
 | 12 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
 | 13 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
 | 14 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
@@ -228,17 +228,17 @@ Self-built tools and experiments · All open source · 57 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) `MIT` | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-21 |
-| 2 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) `MIT` | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
-| 3 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) `MIT` | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
-| 4 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) `MIT` | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
-| 5 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) `MIT` | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
-| 6 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) `MIT` | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
-| 7 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) `MIT` | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 8 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) `MIT` | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
-| 9 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) `MIT` | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
-| 10 | [axima-agent](https://github.com/alanchan-io/axima-agent) `MIT` | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
-| 11 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 1 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) `MIT` | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | `v0.1.0` | 2026-12-21 |
+| 2 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | `v0.1.0` | 2026-12-21 |
+| 3 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) `MIT` | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | `v0.1.0` | 2026-12-21 |
+| 4 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) `MIT` | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | `v0.1.0` | 2026-12-21 |
+| 5 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) `MIT` | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | `v0.1.0` | 2026-12-21 |
+| 6 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) `MIT` | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | `v0.1.0` | 2026-12-21 |
+| 7 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) `MIT` | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | `v0.1.0` | 2026-12-21 |
+| 8 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) `MIT` | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | `v0.1.0` | 2026-12-21 |
+| 9 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) `MIT` | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | `v0.1.0` | 2026-12-21 |
+| 10 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) `MIT` | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | `v0.1.0` | 2026-12-21 |
+| 11 | [axima-agent](https://github.com/alanchan-io/axima-agent) `MIT` | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | `v0.1.0` | 2026-12-21 |
 | 12 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
 | 13 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
 | 14 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
