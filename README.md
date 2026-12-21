@@ -32,7 +32,7 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 ### [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
 
-可验证的零模型上下文压缩 — Compact-Bench 官方数据默认配置下实测 40.6% 细节保留（3786/9330，可复现）
+可验证的零模型上下文压缩 — Compact-Bench 官方数据默认配置下实测 63.1% 细节保留（5888/9330，可复现）
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
@@ -66,7 +66,7 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 ### [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
 
-可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 40.6% 細節保留（3786/9330，可復現）
+可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 63.1% 細節保留（5888/9330，可復現）
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
@@ -100,7 +100,7 @@ Axima main agent — independent agents for daily / coding / office, tool loop, 
 
 ### [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
 
-Verifiable zero-model context compression — 40.6% detail retention on Compact-Bench under default config (measured 3786/9330, reproducible)
+Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
@@ -134,7 +134,7 @@ Axima メインエージェント — daily / coding / office の3シナリオ�
 
 ### [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
 
-検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 40.6% の詳細を保持（3786/9330、再現可能）
+検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 63.1% の詳細を保持（5888/9330、再現可能）
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
