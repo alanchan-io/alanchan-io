@@ -30,6 +30,9 @@ import i18n  # noqa: E402
 USERNAME = "alanchan-io"
 OUT_FILE = "README.md"
 
+# 代表仓库：只展示这三个 AXIMA 系列项目（按名字精确匹配，顺序即展示顺序）
+FEATURED = ["axima-agent", "axima-agent-flux", "axima-agent-spec"]
+
 # 这些仓库不上榜：profile 仓库自身、以及其他你不想展示的
 # 要在清单里隐藏某个仓库，把它的名字（小写）加进下面这个集合即可。
 EXCLUDE = {USERNAME.lower(), ".github", USERNAME.lower() + ".github.io", "alan.github.io"}
@@ -382,78 +385,54 @@ def sync_translations(repos, descs):
 
 
 def build_readme(repos, descs):
-    total = len(repos)
-
+    """极简 profile：logo + 自我介绍 + 三个代表仓库卡片（四语言）。"""
     # GitHub 会给 HTML 锚点 id 加上 user-content- 前缀，链接必须照着写
     nav = " · ".join(
         f'<a href="#user-content-{code}">{i18n.LANG_LABEL[code]}</a>'
         for code in i18n.LANGS
     )
 
-    # 各语言表下方标注的生成日期（本地 UTC+8）。只到「日」而非「分」，
-    # 否则每次自动生成内容都不同，会每 15 分钟多一个 commit 刷屏。
-    # 注意：这是「本页生成日期」，不是各仓库的更新日期（那是表格里的「最近更新」列）。
-    GEN_DATE = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=8)))
-    GEN_LABEL = {
-        "zh-cn": "本页同步于",
-        "zh-tw": "本頁同步於",
-        "en": "Page synced on",
-        "ja": "このページの同期日",
-    }
-
-    # 版本号只查一次，四个语言表共用（不然同一仓库会重复请求四遍）
-    versions = {}
-    for r in repos:
-        versions[r["name"]] = fetch_version(r["full_name"]) or "—"
+    # 按 FEATURED 的顺序排列，并只保留确实抓到的仓库
+    by_name = {r["name"]: r for r in repos}
+    featured = [by_name[n] for n in FEATURED if n in by_name]
 
     blocks = []
     for code in i18n.LANGS:
         ui = i18n.UI[code]
-        rows = []
-        for i, r in enumerate(repos, 1):
-            lang = f"`{r['language']}`" if r.get("language") else "—"
-            # GitHub 对无法识别的授权文件会回 NOASSERTION，这种情况不显示
-            spdx = (r.get("license") or {}).get("spdx_id") or ""
-            lic = f"`{spdx}`" if spdx and spdx != "NOASSERTION" else ""
-            # 许可证跟在项目名后面，紧凑又不占单独一列
-            name_cell = f"[{r['name']}]({r['html_url']}){' ' + lic if lic else ''}"
-            ver = versions[r["name"]]
-            # 优先用已翻译的描述；没有则回落 GitHub 上的原文
-            desc = (descs.get(r["name"]) or {}).get(code) or clean_desc(
+        cards = []
+        for r in featured:
+            name = r["name"]
+            desc = (descs.get(name) or {}).get(code) or clean_desc(
                 r.get("description")
             )
-            rows.append(
-                "| {i} | {name} | {desc} | {lang} | {ver} | {updated} |".format(
-                    i=i,
-                    name=name_cell,
-                    desc=cell(desc),
-                    lang=lang,
-                    ver=f"`{ver}`" if ver != "—" else "—",
-                    # 用 pushed_at（代码最后提交）而不是 updated_at（改描述、改设置都会刷新）
-                    updated=short_date(r.get("pushed_at") or r.get("updated_at")),
-                )
+            lang = f"`{r['language']}`" if r.get("language") else "—"
+            cards.append(
+                f"### [{name}]({r['html_url']})\n\n"
+                f"{cell(desc)}\n\n"
+                f"{lang} · [GitHub]({r['html_url']})"
             )
 
-        header = "| " + " | ".join(ui["cols"]) + " |"
         blocks.append(
             f'<a id="{code}"></a>\n\n'
             f"## {i18n.LANG_LABEL[code]}\n\n"
-            f'{ui["tagline"].format(count=total)}\n\n'
-            f"{header}\n|:-:|:--|:--|:--|:-:|:--|\n"
-            + "\n".join(rows)
-            + f"\n\n> {GEN_LABEL[code]}：{GEN_DATE:%Y-%m-%d}（UTC+8）"
+            f"{i18n.INTRO[code]}\n\n"
+            f"### {ui['featured']}\n\n"
+            + "\n\n".join(cards)
+            + f"\n\n[{ui['all_repos']}](https://github.com/{USERNAME}?tab=repositories)"
         )
 
     sep = "\n\n---\n\n"
-    titles = " · ".join(i18n.UI[c]["title"] for c in i18n.LANGS)
+    tagline = i18n.UI["zh-cn"]["title"]
 
     return f"""<div align="center">
 
-# {titles}
+<img src="assets/logo.png" width="180" alt="AXIMA logo" />
+
+# AXIMA
+
+{tagline}
 
 {nav}
-
-[![Repos](https://img.shields.io/badge/repos-{total}-blue?style=flat-square)](https://github.com/{USERNAME}?tab=repositories)
 
 </div>
 
@@ -463,26 +442,26 @@ def build_readme(repos, descs):
 
 ---
 
-<sub>Auto-synced every 15 min by GitHub Actions · 每 15 分鐘自動同步 · <a href="https://github.com/{USERNAME}/{USERNAME}/actions">Actions</a></sub>
+<sub>{i18n.UI['en']['footer']} · <a href="https://github.com/{USERNAME}/{USERNAME}/actions">Actions</a></sub>
 """
 
 
 def main():
+    # 只抓三个代表仓库；其余仓库不展示。
+    # 保留 private / fork 过滤，避免误把不该公开的仓库写进 README。
+    wanted = set(FEATURED)
     repos = [
         r
         for r in fetch_all_repos()
-        if r["name"].lower() not in EXCLUDE
-        # 过滤 fork
+        if r["name"] in wanted
         and not r.get("fork")
-        # 只收公开仓库：带 token 请求 /users/{name}/repos 会返回自己的 private 仓库，
-        # 一旦上榜就等于把仓库名公开泄露，务必保留这道判断
         and not r.get("private")
     ]
-    # 与表格里的「最近更新」保持一致，按代码提交时间排
-    repos.sort(key=lambda r: r.get("pushed_at") or r.get("updated_at") or "", reverse=True)
 
     descs = load_descriptions()
 
+    # 极简 profile 的描述是手写在 descriptions.json 里的，不再依赖 LLM 自动翻译。
+    # 保留开关仅为兼容旧流程；默认不会改动文件。
     if os.environ.get("AUTO_TRANSLATE") == "1":
         if sync_translations(repos, descs):
             save_descriptions(descs)
