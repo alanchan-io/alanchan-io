@@ -140,19 +140,19 @@
     "_draft": true
   },
   "context-compress": {
-    "zh-cn": "为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留81.6%的细节（9330个原子）。",
-    "zh-tw": "可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上81.6%細節保留 (9330原子)。",
-    "en": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
-    "ja": "AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上で81.6%の詳細保持率 (9330 atoms)",
-    "_source": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+    "zh-cn": "为AI代理验证的零模型上下文压缩。在Compact-Bench官方数据上保留默认配置实测 40.6%（3786/9330）的细节（9330个原子）。",
+    "zh-tw": "可验证的零模型情境壓縮對AI代理。Compact-Bench官方數據上默認配置實測 40.6%（3786/9330）細節保留 (9330原子)。",
+    "en": "Verifiable zero-model context compression for AI agents. 40.6% under default config (3786/9330) detail retention on Compact-Bench official data (9330 atoms).",
+    "ja": "AIエージェント向けの検証可能なゼロモデルによるコンテキスト圧縮。Compact-Benchの公式データ上でデフォルト設定で実測 40.6%（3786/9330）の詳細保持率 (9330 atoms)",
+    "_source": "Verifiable zero-model context compression for AI agents. 40.6% under default config (3786/9330) detail retention on Compact-Bench official data (9330 atoms).",
     "_draft": true
   },
   "Axima-Flux": {
-    "zh-cn": "可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为81.6%。",
-    "zh-tw": "可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留81.6%細節 (9330原子)。",
-    "en": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
-    "ja": "検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データで81.6%の詳細保持率 (9330 atoms)",
-    "_source": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+    "zh-cn": "可验证的零模型上下文压缩，用于AI代理。在Compact-Bench官方数据（9330原子）上，细节保留率为默认配置实测 40.6%（3786/9330）。",
+    "zh-tw": "可验证零模型情境壓縮對AI代理。在Compact-Bench官方數據上保留默認配置實測 40.6%（3786/9330）細節 (9330原子)。",
+    "en": "Verifiable zero-model context compression for AI agents. 40.6% under default config (3786/9330) detail retention on Compact-Bench official data (9330 atoms).",
+    "ja": "検証可能なゼロモデルコンテキスト圧縮AIエージェント向け。Compact-Benchの公式データでデフォルト設定で実測 40.6%（3786/9330）の詳細保持率 (9330 atoms)",
+    "_source": "Verifiable zero-model context compression for AI agents. 40.6% under default config (3786/9330) detail retention on Compact-Bench official data (9330 atoms).",
     "_draft": true
   },
   "axima-agent": {
