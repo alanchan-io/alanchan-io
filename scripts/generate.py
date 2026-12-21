@@ -416,23 +416,24 @@ def build_readme(repos, descs):
             f'<a id="{code}"></a>\n\n'
             f"## {i18n.LANG_LABEL[code]}\n\n"
             f"{i18n.INTRO[code]}\n\n"
-            f"### {ui['featured']}\n\n"
+            f"### <img src=\"assets/logo.png\" width=\"28\" alt=\"AXIMA\" /> {ui['series_label']}\n\n"
             + "\n\n".join(cards)
             + f"\n\n[{ui['all_repos']}](https://github.com/{USERNAME}?tab=repositories)"
         )
 
     sep = "\n\n---\n\n"
-    tagline = i18n.UI["zh-cn"]["title"]
+    subtitle = i18n.UI["en"]["title"]
+    email = "38_newel_ditto@icloud.com"
 
     return f"""<div align="center">
 
-<img src="assets/logo.png" width="180" alt="AXIMA logo" />
+# Alan
 
-# AXIMA
-
-{tagline}
+{subtitle}
 
 {nav}
+
+<a href="mailto:{email}">{email}</a>
 
 </div>
 
