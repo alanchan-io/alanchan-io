@@ -13,25 +13,59 @@ LANG_LABEL = {
     "ja": "日本語",
 }
 
+# 自我介绍（四语言）。想改措辞直接改这里，不会被自动生成覆盖。
+INTRO = {
+    "zh-cn": (
+        "你好，我是 Alan，一名独立开发者。\n\n"
+        "我热爱开源，专注构建**轻量、可靠、可验证**的工具——从 AI Agent 框架、"
+        "上下文压缩技术，到 WebGPU 渲染与各种本地优先的小工具。"
+        "AXIMA 是我维护的开源系列，全部免费、开放源代码。"
+    ),
+    "zh-tw": (
+        "你好，我是 Alan，一名獨立開發者。\n\n"
+        "我熱愛開源，專注打造**輕量、可靠、可驗證**的工具——從 AI Agent 框架、"
+        "脈絡壓縮技術，到 WebGPU 渲染與各種本機優先的小工具。"
+        "AXIMA 是我維護的開源系列，全部免費、開放原始碼。"
+    ),
+    "en": (
+        "Hi, I'm Alan — an independent developer.\n\n"
+        "I love open source and focus on building **lightweight, reliable, "
+        "verifiable** tools — from AI agent frameworks and context-compression "
+        "tech to WebGPU rendering and local-first utilities. AXIMA is the "
+        "open-source series I maintain: all free, all open source."
+    ),
+    "ja": (
+        "こんにちは、Alan です。個人開発者です。\n\n"
+        "オープンソースが大好きで、**軽量で信頼でき、検証可能**なツールづくりに"
+        "力を入れています——AI エージェント基盤やコンテキスト圧縮技術から、"
+        "WebGPU レンダリング、ローカルファーストな小道具まで。AXIMA は私が"
+        "保守するオープンソース・シリーズで、すべて無料・オープンソースです。"
+    ),
+}
+
 UI = {
     "zh-cn": {
-        "title": "项目合集",
-        "tagline": "自制工具与实验项目 · 全部开源 · 共 {count} 个",
-        "cols": ["#", "项目", "说明", "语言", "版本", "最近更新"],
+        "title": "AXIMA · 开源系列",
+        "featured": "代表项目",
+        "all_repos": "查看全部开源仓库",
+        "footer": "每 15 分钟由 GitHub Actions 自动同步",
     },
     "zh-tw": {
-        "title": "專案合集",
-        "tagline": "自製工具與實驗專案 · 全部開源 · 共 {count} 個",
-        "cols": ["#", "專案", "說明", "語言", "版本", "最近更新"],
+        "title": "AXIMA · 開源系列",
+        "featured": "代表專案",
+        "all_repos": "查看全部開源倉庫",
+        "footer": "每 15 分鐘由 GitHub Actions 自動同步",
     },
     "en": {
-        "title": "Projects",
-        "tagline": "Self-built tools and experiments · All open source · {count} in total",
-        "cols": ["#", "Project", "Description", "Language", "Version", "Updated"],
+        "title": "AXIMA · Open Source",
+        "featured": "Featured Projects",
+        "all_repos": "View all repositories",
+        "footer": "Auto-synced every 15 min by GitHub Actions",
     },
     "ja": {
-        "title": "プロジェクト",
-        "tagline": "自作ツールと実験プロジェクト · すべてオープンソース · 全 {count} 件",
-        "cols": ["#", "プロジェクト", "説明", "言語", "バージョン", "更新日"],
+        "title": "AXIMA · オープンソース",
+        "featured": "注目プロジェクト",
+        "all_repos": "すべてのリポジトリを見る",
+        "footer": "GitHub Actions が 15 分ごとに自動同期",
     },
 }
