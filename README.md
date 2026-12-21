@@ -48,7 +48,7 @@
 | 28 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
 | 29 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
 | 30 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `Python` | — | 2026-12-21 |
+| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
 | 32 | [axima-agent](https://github.com/alanchan-io/axima-agent) | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
 | 33 | [Axima](https://github.com/alanchan-io/Axima) | Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack | — | — | 2026-12-21 |
 | 34 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
@@ -118,7 +118,7 @@
 | 28 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
 | 29 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
 | 30 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `Python` | — | 2026-12-21 |
+| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
 | 32 | [axima-agent](https://github.com/alanchan-io/axima-agent) | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
 | 33 | [Axima](https://github.com/alanchan-io/Axima) | Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack | — | — | 2026-12-21 |
 | 34 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
@@ -188,7 +188,7 @@ Self-built tools and experiments · All open source · 57 in total
 | 28 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
 | 29 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
 | 30 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `Python` | — | 2026-12-21 |
+| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
 | 32 | [axima-agent](https://github.com/alanchan-io/axima-agent) | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
 | 33 | [Axima](https://github.com/alanchan-io/Axima) | Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack | — | — | 2026-12-21 |
 | 34 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
@@ -258,7 +258,7 @@ Self-built tools and experiments · All open source · 57 in total
 | 28 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
 | 29 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
 | 30 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `Python` | — | 2026-12-21 |
+| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
 | 32 | [axima-agent](https://github.com/alanchan-io/axima-agent) | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
 | 33 | [Axima](https://github.com/alanchan-io/Axima) | Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack | — | — | 2026-12-21 |
 | 34 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
