@@ -18,37 +18,37 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
-| 2 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
-| 3 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
-| 4 | [axima-rt-scene-tools](https://github.com/alanchan-io/axima-rt-scene-tools) | Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve)… | `JavaScript` | — | 2026-12-21 |
-| 5 | [axima-rt-procedural-materials](https://github.com/alanchan-io/axima-rt-procedural-materials) | Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zer… | `JavaScript` | — | 2026-12-21 |
-| 6 | [axima-rt-procedural-geometry](https://github.com/alanchan-io/axima-rt-procedural-geometry) | Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes… | `JavaScript` | — | 2026-12-21 |
-| 7 | [axima-rt-procedural-builders](https://github.com/alanchan-io/axima-rt-procedural-builders) | Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian… | `JavaScript` | — | 2026-12-21 |
-| 8 | [axima-rt-postfx](https://github.com/alanchan-io/axima-rt-postfx) | Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussi… | `WGSL` | — | 2026-12-21 |
-| 9 | [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer) | Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE… | `WGSL` | — | 2026-12-21 |
-| 10 | [axima-rt-light-cdf](https://github.com/alanchan-io/axima-rt-light-cdf) | PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGS… | `JavaScript` | — | 2026-12-21 |
-| 11 | [axima-rt-ibl-prefilter](https://github.com/alanchan-io/axima-rt-ibl-prefilter) | Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-d… | `WGSL` | — | 2026-12-21 |
-| 12 | [axima-rt-hybrid-renderer](https://github.com/alanchan-io/axima-rt-hybrid-renderer) | GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSA… | `WGSL` | — | 2026-12-21 |
-| 13 | [axima-rt-heterogeneous-fog](https://github.com/alanchan-io/axima-rt-heterogeneous-fog) | PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & fre… | `WGSL` | — | 2026-12-21 |
-| 14 | [axima-rt-hdri-environment](https://github.com/alanchan-io/axima-rt-hdri-environment) | PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 15 | [axima-rt-gpu-contract](https://github.com/alanchan-io/axima-rt-gpu-contract) | PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registr… | `JavaScript` | — | 2026-12-21 |
-| 16 | [axima-rt-fft-ocean](https://github.com/alanchan-io/axima-rt-fft-ocean) | PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 17 | [axima-rt-dual-mode-textures](https://github.com/alanchan-io/axima-rt-dual-mode-textures) | PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in sin… | `JavaScript` | — | 2026-12-21 |
-| 18 | [axima-rt-catmull-clark](https://github.com/alanchan-io/axima-rt-catmull-clark) | PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 19 | [axima-rt-bvh](https://github.com/alanchan-io/axima-rt-bvh) | CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL). | `JavaScript` | — | 2026-12-21 |
-| 20 | [axima-rt-blue-noise](https://github.com/alanchan-io/axima-rt-blue-noise) | PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 21 | [axima-rt-atrous-denoiser](https://github.com/alanchan-io/axima-rt-atrous-denoiser) | Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; | `WGSL` | — | 2026-12-21 |
-| 22 | [axima-rt-asset-io](https://github.com/alanchan-io/axima-rt-asset-io) | glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* mater… | `JavaScript` | — | 2026-12-21 |
-| 23 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
-| 24 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
-| 25 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
-| 26 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
-| 27 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
-| 28 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
-| 29 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
-| 30 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 1 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 2 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
+| 3 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
+| 4 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
+| 5 | [axima-rt-scene-tools](https://github.com/alanchan-io/axima-rt-scene-tools) | Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve)… | `JavaScript` | — | 2026-12-21 |
+| 6 | [axima-rt-procedural-materials](https://github.com/alanchan-io/axima-rt-procedural-materials) | Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zer… | `JavaScript` | — | 2026-12-21 |
+| 7 | [axima-rt-procedural-geometry](https://github.com/alanchan-io/axima-rt-procedural-geometry) | Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes… | `JavaScript` | — | 2026-12-21 |
+| 8 | [axima-rt-procedural-builders](https://github.com/alanchan-io/axima-rt-procedural-builders) | Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian… | `JavaScript` | — | 2026-12-21 |
+| 9 | [axima-rt-postfx](https://github.com/alanchan-io/axima-rt-postfx) | Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussi… | `WGSL` | — | 2026-12-21 |
+| 10 | [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer) | Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE… | `WGSL` | — | 2026-12-21 |
+| 11 | [axima-rt-light-cdf](https://github.com/alanchan-io/axima-rt-light-cdf) | PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGS… | `JavaScript` | — | 2026-12-21 |
+| 12 | [axima-rt-ibl-prefilter](https://github.com/alanchan-io/axima-rt-ibl-prefilter) | Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-d… | `WGSL` | — | 2026-12-21 |
+| 13 | [axima-rt-hybrid-renderer](https://github.com/alanchan-io/axima-rt-hybrid-renderer) | GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSA… | `WGSL` | — | 2026-12-21 |
+| 14 | [axima-rt-heterogeneous-fog](https://github.com/alanchan-io/axima-rt-heterogeneous-fog) | PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & fre… | `WGSL` | — | 2026-12-21 |
+| 15 | [axima-rt-hdri-environment](https://github.com/alanchan-io/axima-rt-hdri-environment) | PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 16 | [axima-rt-gpu-contract](https://github.com/alanchan-io/axima-rt-gpu-contract) | PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registr… | `JavaScript` | — | 2026-12-21 |
+| 17 | [axima-rt-fft-ocean](https://github.com/alanchan-io/axima-rt-fft-ocean) | PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 18 | [axima-rt-dual-mode-textures](https://github.com/alanchan-io/axima-rt-dual-mode-textures) | PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in sin… | `JavaScript` | — | 2026-12-21 |
+| 19 | [axima-rt-catmull-clark](https://github.com/alanchan-io/axima-rt-catmull-clark) | PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 20 | [axima-rt-bvh](https://github.com/alanchan-io/axima-rt-bvh) | CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL). | `JavaScript` | — | 2026-12-21 |
+| 21 | [axima-rt-blue-noise](https://github.com/alanchan-io/axima-rt-blue-noise) | PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 22 | [axima-rt-atrous-denoiser](https://github.com/alanchan-io/axima-rt-atrous-denoiser) | Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; | `WGSL` | — | 2026-12-21 |
+| 23 | [axima-rt-asset-io](https://github.com/alanchan-io/axima-rt-asset-io) | glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* mater… | `JavaScript` | — | 2026-12-21 |
+| 24 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
+| 25 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
+| 26 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
+| 27 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
+| 28 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
+| 29 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
+| 30 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
+| 31 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
 | 32 | [axima-agent](https://github.com/alanchan-io/axima-agent) | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
 | 33 | [Axima](https://github.com/alanchan-io/Axima) | Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack | — | — | 2026-12-21 |
 | 34 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
@@ -88,37 +88,37 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
-| 2 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
-| 3 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
-| 4 | [axima-rt-scene-tools](https://github.com/alanchan-io/axima-rt-scene-tools) | Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve)… | `JavaScript` | — | 2026-12-21 |
-| 5 | [axima-rt-procedural-materials](https://github.com/alanchan-io/axima-rt-procedural-materials) | Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zer… | `JavaScript` | — | 2026-12-21 |
-| 6 | [axima-rt-procedural-geometry](https://github.com/alanchan-io/axima-rt-procedural-geometry) | Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes… | `JavaScript` | — | 2026-12-21 |
-| 7 | [axima-rt-procedural-builders](https://github.com/alanchan-io/axima-rt-procedural-builders) | Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian… | `JavaScript` | — | 2026-12-21 |
-| 8 | [axima-rt-postfx](https://github.com/alanchan-io/axima-rt-postfx) | Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussi… | `WGSL` | — | 2026-12-21 |
-| 9 | [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer) | Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE… | `WGSL` | — | 2026-12-21 |
-| 10 | [axima-rt-light-cdf](https://github.com/alanchan-io/axima-rt-light-cdf) | PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGS… | `JavaScript` | — | 2026-12-21 |
-| 11 | [axima-rt-ibl-prefilter](https://github.com/alanchan-io/axima-rt-ibl-prefilter) | Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-d… | `WGSL` | — | 2026-12-21 |
-| 12 | [axima-rt-hybrid-renderer](https://github.com/alanchan-io/axima-rt-hybrid-renderer) | GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSA… | `WGSL` | — | 2026-12-21 |
-| 13 | [axima-rt-heterogeneous-fog](https://github.com/alanchan-io/axima-rt-heterogeneous-fog) | PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & fre… | `WGSL` | — | 2026-12-21 |
-| 14 | [axima-rt-hdri-environment](https://github.com/alanchan-io/axima-rt-hdri-environment) | PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 15 | [axima-rt-gpu-contract](https://github.com/alanchan-io/axima-rt-gpu-contract) | PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registr… | `JavaScript` | — | 2026-12-21 |
-| 16 | [axima-rt-fft-ocean](https://github.com/alanchan-io/axima-rt-fft-ocean) | PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 17 | [axima-rt-dual-mode-textures](https://github.com/alanchan-io/axima-rt-dual-mode-textures) | PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in sin… | `JavaScript` | — | 2026-12-21 |
-| 18 | [axima-rt-catmull-clark](https://github.com/alanchan-io/axima-rt-catmull-clark) | PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 19 | [axima-rt-bvh](https://github.com/alanchan-io/axima-rt-bvh) | CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL). | `JavaScript` | — | 2026-12-21 |
-| 20 | [axima-rt-blue-noise](https://github.com/alanchan-io/axima-rt-blue-noise) | PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 21 | [axima-rt-atrous-denoiser](https://github.com/alanchan-io/axima-rt-atrous-denoiser) | Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; | `WGSL` | — | 2026-12-21 |
-| 22 | [axima-rt-asset-io](https://github.com/alanchan-io/axima-rt-asset-io) | glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* mater… | `JavaScript` | — | 2026-12-21 |
-| 23 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
-| 24 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
-| 25 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
-| 26 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
-| 27 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
-| 28 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
-| 29 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
-| 30 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 1 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 2 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
+| 3 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
+| 4 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
+| 5 | [axima-rt-scene-tools](https://github.com/alanchan-io/axima-rt-scene-tools) | Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve)… | `JavaScript` | — | 2026-12-21 |
+| 6 | [axima-rt-procedural-materials](https://github.com/alanchan-io/axima-rt-procedural-materials) | Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zer… | `JavaScript` | — | 2026-12-21 |
+| 7 | [axima-rt-procedural-geometry](https://github.com/alanchan-io/axima-rt-procedural-geometry) | Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes… | `JavaScript` | — | 2026-12-21 |
+| 8 | [axima-rt-procedural-builders](https://github.com/alanchan-io/axima-rt-procedural-builders) | Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian… | `JavaScript` | — | 2026-12-21 |
+| 9 | [axima-rt-postfx](https://github.com/alanchan-io/axima-rt-postfx) | Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussi… | `WGSL` | — | 2026-12-21 |
+| 10 | [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer) | Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE… | `WGSL` | — | 2026-12-21 |
+| 11 | [axima-rt-light-cdf](https://github.com/alanchan-io/axima-rt-light-cdf) | PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGS… | `JavaScript` | — | 2026-12-21 |
+| 12 | [axima-rt-ibl-prefilter](https://github.com/alanchan-io/axima-rt-ibl-prefilter) | Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-d… | `WGSL` | — | 2026-12-21 |
+| 13 | [axima-rt-hybrid-renderer](https://github.com/alanchan-io/axima-rt-hybrid-renderer) | GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSA… | `WGSL` | — | 2026-12-21 |
+| 14 | [axima-rt-heterogeneous-fog](https://github.com/alanchan-io/axima-rt-heterogeneous-fog) | PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & fre… | `WGSL` | — | 2026-12-21 |
+| 15 | [axima-rt-hdri-environment](https://github.com/alanchan-io/axima-rt-hdri-environment) | PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 16 | [axima-rt-gpu-contract](https://github.com/alanchan-io/axima-rt-gpu-contract) | PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registr… | `JavaScript` | — | 2026-12-21 |
+| 17 | [axima-rt-fft-ocean](https://github.com/alanchan-io/axima-rt-fft-ocean) | PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 18 | [axima-rt-dual-mode-textures](https://github.com/alanchan-io/axima-rt-dual-mode-textures) | PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in sin… | `JavaScript` | — | 2026-12-21 |
+| 19 | [axima-rt-catmull-clark](https://github.com/alanchan-io/axima-rt-catmull-clark) | PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 20 | [axima-rt-bvh](https://github.com/alanchan-io/axima-rt-bvh) | CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL). | `JavaScript` | — | 2026-12-21 |
+| 21 | [axima-rt-blue-noise](https://github.com/alanchan-io/axima-rt-blue-noise) | PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 22 | [axima-rt-atrous-denoiser](https://github.com/alanchan-io/axima-rt-atrous-denoiser) | Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; | `WGSL` | — | 2026-12-21 |
+| 23 | [axima-rt-asset-io](https://github.com/alanchan-io/axima-rt-asset-io) | glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* mater… | `JavaScript` | — | 2026-12-21 |
+| 24 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
+| 25 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
+| 26 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
+| 27 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
+| 28 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
+| 29 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
+| 30 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
+| 31 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
 | 32 | [axima-agent](https://github.com/alanchan-io/axima-agent) | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
 | 33 | [Axima](https://github.com/alanchan-io/Axima) | Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack | — | — | 2026-12-21 |
 | 34 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
@@ -158,37 +158,37 @@ Self-built tools and experiments · All open source · 57 in total
 
 | # | Project | Description | Language | Version | Updated |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
-| 2 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
-| 3 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
-| 4 | [axima-rt-scene-tools](https://github.com/alanchan-io/axima-rt-scene-tools) | Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve)… | `JavaScript` | — | 2026-12-21 |
-| 5 | [axima-rt-procedural-materials](https://github.com/alanchan-io/axima-rt-procedural-materials) | Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zer… | `JavaScript` | — | 2026-12-21 |
-| 6 | [axima-rt-procedural-geometry](https://github.com/alanchan-io/axima-rt-procedural-geometry) | Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes… | `JavaScript` | — | 2026-12-21 |
-| 7 | [axima-rt-procedural-builders](https://github.com/alanchan-io/axima-rt-procedural-builders) | Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian… | `JavaScript` | — | 2026-12-21 |
-| 8 | [axima-rt-postfx](https://github.com/alanchan-io/axima-rt-postfx) | Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussi… | `WGSL` | — | 2026-12-21 |
-| 9 | [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer) | Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE… | `WGSL` | — | 2026-12-21 |
-| 10 | [axima-rt-light-cdf](https://github.com/alanchan-io/axima-rt-light-cdf) | PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGS… | `JavaScript` | — | 2026-12-21 |
-| 11 | [axima-rt-ibl-prefilter](https://github.com/alanchan-io/axima-rt-ibl-prefilter) | Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-d… | `WGSL` | — | 2026-12-21 |
-| 12 | [axima-rt-hybrid-renderer](https://github.com/alanchan-io/axima-rt-hybrid-renderer) | GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSA… | `WGSL` | — | 2026-12-21 |
-| 13 | [axima-rt-heterogeneous-fog](https://github.com/alanchan-io/axima-rt-heterogeneous-fog) | PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & fre… | `WGSL` | — | 2026-12-21 |
-| 14 | [axima-rt-hdri-environment](https://github.com/alanchan-io/axima-rt-hdri-environment) | PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 15 | [axima-rt-gpu-contract](https://github.com/alanchan-io/axima-rt-gpu-contract) | PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registr… | `JavaScript` | — | 2026-12-21 |
-| 16 | [axima-rt-fft-ocean](https://github.com/alanchan-io/axima-rt-fft-ocean) | PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 17 | [axima-rt-dual-mode-textures](https://github.com/alanchan-io/axima-rt-dual-mode-textures) | PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in sin… | `JavaScript` | — | 2026-12-21 |
-| 18 | [axima-rt-catmull-clark](https://github.com/alanchan-io/axima-rt-catmull-clark) | PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 19 | [axima-rt-bvh](https://github.com/alanchan-io/axima-rt-bvh) | CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL). | `JavaScript` | — | 2026-12-21 |
-| 20 | [axima-rt-blue-noise](https://github.com/alanchan-io/axima-rt-blue-noise) | PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 21 | [axima-rt-atrous-denoiser](https://github.com/alanchan-io/axima-rt-atrous-denoiser) | Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; | `WGSL` | — | 2026-12-21 |
-| 22 | [axima-rt-asset-io](https://github.com/alanchan-io/axima-rt-asset-io) | glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* mater… | `JavaScript` | — | 2026-12-21 |
-| 23 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
-| 24 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
-| 25 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
-| 26 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
-| 27 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
-| 28 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
-| 29 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
-| 30 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 1 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 2 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
+| 3 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
+| 4 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
+| 5 | [axima-rt-scene-tools](https://github.com/alanchan-io/axima-rt-scene-tools) | Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve)… | `JavaScript` | — | 2026-12-21 |
+| 6 | [axima-rt-procedural-materials](https://github.com/alanchan-io/axima-rt-procedural-materials) | Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zer… | `JavaScript` | — | 2026-12-21 |
+| 7 | [axima-rt-procedural-geometry](https://github.com/alanchan-io/axima-rt-procedural-geometry) | Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes… | `JavaScript` | — | 2026-12-21 |
+| 8 | [axima-rt-procedural-builders](https://github.com/alanchan-io/axima-rt-procedural-builders) | Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian… | `JavaScript` | — | 2026-12-21 |
+| 9 | [axima-rt-postfx](https://github.com/alanchan-io/axima-rt-postfx) | Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussi… | `WGSL` | — | 2026-12-21 |
+| 10 | [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer) | Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE… | `WGSL` | — | 2026-12-21 |
+| 11 | [axima-rt-light-cdf](https://github.com/alanchan-io/axima-rt-light-cdf) | PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGS… | `JavaScript` | — | 2026-12-21 |
+| 12 | [axima-rt-ibl-prefilter](https://github.com/alanchan-io/axima-rt-ibl-prefilter) | Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-d… | `WGSL` | — | 2026-12-21 |
+| 13 | [axima-rt-hybrid-renderer](https://github.com/alanchan-io/axima-rt-hybrid-renderer) | GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSA… | `WGSL` | — | 2026-12-21 |
+| 14 | [axima-rt-heterogeneous-fog](https://github.com/alanchan-io/axima-rt-heterogeneous-fog) | PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & fre… | `WGSL` | — | 2026-12-21 |
+| 15 | [axima-rt-hdri-environment](https://github.com/alanchan-io/axima-rt-hdri-environment) | PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 16 | [axima-rt-gpu-contract](https://github.com/alanchan-io/axima-rt-gpu-contract) | PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registr… | `JavaScript` | — | 2026-12-21 |
+| 17 | [axima-rt-fft-ocean](https://github.com/alanchan-io/axima-rt-fft-ocean) | PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 18 | [axima-rt-dual-mode-textures](https://github.com/alanchan-io/axima-rt-dual-mode-textures) | PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in sin… | `JavaScript` | — | 2026-12-21 |
+| 19 | [axima-rt-catmull-clark](https://github.com/alanchan-io/axima-rt-catmull-clark) | PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 20 | [axima-rt-bvh](https://github.com/alanchan-io/axima-rt-bvh) | CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL). | `JavaScript` | — | 2026-12-21 |
+| 21 | [axima-rt-blue-noise](https://github.com/alanchan-io/axima-rt-blue-noise) | PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 22 | [axima-rt-atrous-denoiser](https://github.com/alanchan-io/axima-rt-atrous-denoiser) | Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; | `WGSL` | — | 2026-12-21 |
+| 23 | [axima-rt-asset-io](https://github.com/alanchan-io/axima-rt-asset-io) | glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* mater… | `JavaScript` | — | 2026-12-21 |
+| 24 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
+| 25 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
+| 26 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
+| 27 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
+| 28 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
+| 29 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
+| 30 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
+| 31 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
 | 32 | [axima-agent](https://github.com/alanchan-io/axima-agent) | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
 | 33 | [Axima](https://github.com/alanchan-io/Axima) | Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack | — | — | 2026-12-21 |
 | 34 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
@@ -228,37 +228,37 @@ Self-built tools and experiments · All open source · 57 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
-| 2 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
-| 3 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
-| 4 | [axima-rt-scene-tools](https://github.com/alanchan-io/axima-rt-scene-tools) | Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve)… | `JavaScript` | — | 2026-12-21 |
-| 5 | [axima-rt-procedural-materials](https://github.com/alanchan-io/axima-rt-procedural-materials) | Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zer… | `JavaScript` | — | 2026-12-21 |
-| 6 | [axima-rt-procedural-geometry](https://github.com/alanchan-io/axima-rt-procedural-geometry) | Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes… | `JavaScript` | — | 2026-12-21 |
-| 7 | [axima-rt-procedural-builders](https://github.com/alanchan-io/axima-rt-procedural-builders) | Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian… | `JavaScript` | — | 2026-12-21 |
-| 8 | [axima-rt-postfx](https://github.com/alanchan-io/axima-rt-postfx) | Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussi… | `WGSL` | — | 2026-12-21 |
-| 9 | [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer) | Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE… | `WGSL` | — | 2026-12-21 |
-| 10 | [axima-rt-light-cdf](https://github.com/alanchan-io/axima-rt-light-cdf) | PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGS… | `JavaScript` | — | 2026-12-21 |
-| 11 | [axima-rt-ibl-prefilter](https://github.com/alanchan-io/axima-rt-ibl-prefilter) | Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-d… | `WGSL` | — | 2026-12-21 |
-| 12 | [axima-rt-hybrid-renderer](https://github.com/alanchan-io/axima-rt-hybrid-renderer) | GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSA… | `WGSL` | — | 2026-12-21 |
-| 13 | [axima-rt-heterogeneous-fog](https://github.com/alanchan-io/axima-rt-heterogeneous-fog) | PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & fre… | `WGSL` | — | 2026-12-21 |
-| 14 | [axima-rt-hdri-environment](https://github.com/alanchan-io/axima-rt-hdri-environment) | PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 15 | [axima-rt-gpu-contract](https://github.com/alanchan-io/axima-rt-gpu-contract) | PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registr… | `JavaScript` | — | 2026-12-21 |
-| 16 | [axima-rt-fft-ocean](https://github.com/alanchan-io/axima-rt-fft-ocean) | PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 17 | [axima-rt-dual-mode-textures](https://github.com/alanchan-io/axima-rt-dual-mode-textures) | PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in sin… | `JavaScript` | — | 2026-12-21 |
-| 18 | [axima-rt-catmull-clark](https://github.com/alanchan-io/axima-rt-catmull-clark) | PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 19 | [axima-rt-bvh](https://github.com/alanchan-io/axima-rt-bvh) | CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL). | `JavaScript` | — | 2026-12-21 |
-| 20 | [axima-rt-blue-noise](https://github.com/alanchan-io/axima-rt-blue-noise) | PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
-| 21 | [axima-rt-atrous-denoiser](https://github.com/alanchan-io/axima-rt-atrous-denoiser) | Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; | `WGSL` | — | 2026-12-21 |
-| 22 | [axima-rt-asset-io](https://github.com/alanchan-io/axima-rt-asset-io) | glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* mater… | `JavaScript` | — | 2026-12-21 |
-| 23 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
-| 24 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
-| 25 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
-| 26 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
-| 27 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
-| 28 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
-| 29 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
-| 30 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
-| 31 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 1 | [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux) `MIT` | Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data… | `HTML` | — | 2026-12-21 |
+| 2 | [axima-rt-texture-atlas](https://github.com/alanchan-io/axima-rt-texture-atlas) | RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL… | `JavaScript` | — | 2026-12-21 |
+| 3 | [axima-rt-temporal-reprojection](https://github.com/alanchan-io/axima-rt-temporal-reprojection) | PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth re… | `JavaScript` | — | 2026-12-21 |
+| 4 | [axima-rt-single-file-bundler](https://github.com/alanchan-io/axima-rt-single-file-bundler) | Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalo… | `JavaScript` | — | 2026-12-21 |
+| 5 | [axima-rt-scene-tools](https://github.com/alanchan-io/axima-rt-scene-tools) | Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve)… | `JavaScript` | — | 2026-12-21 |
+| 6 | [axima-rt-procedural-materials](https://github.com/alanchan-io/axima-rt-procedural-materials) | Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zer… | `JavaScript` | — | 2026-12-21 |
+| 7 | [axima-rt-procedural-geometry](https://github.com/alanchan-io/axima-rt-procedural-geometry) | Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes… | `JavaScript` | — | 2026-12-21 |
+| 8 | [axima-rt-procedural-builders](https://github.com/alanchan-io/axima-rt-procedural-builders) | Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian… | `JavaScript` | — | 2026-12-21 |
+| 9 | [axima-rt-postfx](https://github.com/alanchan-io/axima-rt-postfx) | Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussi… | `WGSL` | — | 2026-12-21 |
+| 10 | [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer) | Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE… | `WGSL` | — | 2026-12-21 |
+| 11 | [axima-rt-light-cdf](https://github.com/alanchan-io/axima-rt-light-cdf) | PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGS… | `JavaScript` | — | 2026-12-21 |
+| 12 | [axima-rt-ibl-prefilter](https://github.com/alanchan-io/axima-rt-ibl-prefilter) | Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-d… | `WGSL` | — | 2026-12-21 |
+| 13 | [axima-rt-hybrid-renderer](https://github.com/alanchan-io/axima-rt-hybrid-renderer) | GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSA… | `WGSL` | — | 2026-12-21 |
+| 14 | [axima-rt-heterogeneous-fog](https://github.com/alanchan-io/axima-rt-heterogeneous-fog) | PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & fre… | `WGSL` | — | 2026-12-21 |
+| 15 | [axima-rt-hdri-environment](https://github.com/alanchan-io/axima-rt-hdri-environment) | PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 16 | [axima-rt-gpu-contract](https://github.com/alanchan-io/axima-rt-gpu-contract) | PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registr… | `JavaScript` | — | 2026-12-21 |
+| 17 | [axima-rt-fft-ocean](https://github.com/alanchan-io/axima-rt-fft-ocean) | PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 18 | [axima-rt-dual-mode-textures](https://github.com/alanchan-io/axima-rt-dual-mode-textures) | PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in sin… | `JavaScript` | — | 2026-12-21 |
+| 19 | [axima-rt-catmull-clark](https://github.com/alanchan-io/axima-rt-catmull-clark) | PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 20 | [axima-rt-bvh](https://github.com/alanchan-io/axima-rt-bvh) | CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL). | `JavaScript` | — | 2026-12-21 |
+| 21 | [axima-rt-blue-noise](https://github.com/alanchan-io/axima-rt-blue-noise) | PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM). | `JavaScript` | — | 2026-12-21 |
+| 22 | [axima-rt-atrous-denoiser](https://github.com/alanchan-io/axima-rt-atrous-denoiser) | Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; | `WGSL` | — | 2026-12-21 |
+| 23 | [axima-rt-asset-io](https://github.com/alanchan-io/axima-rt-asset-io) | glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* mater… | `JavaScript` | — | 2026-12-21 |
+| 24 | [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec) | 跨语言规格书 — 纯文档零代码，定义 Axima 系列行为契约 | — | — | 2026-12-21 |
+| 25 | [axima-agent-bench](https://github.com/alanchan-io/axima-agent-bench) | 可重放轨迹评测 — Token/正确率基准，证明压缩真的有效 | `Python` | — | 2026-12-21 |
+| 26 | [axima-agent-evolve](https://github.com/alanchan-io/axima-agent-evolve) | AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能 | `Python` | — | 2026-12-21 |
+| 27 | [axima-agent-map](https://github.com/alanchan-io/axima-agent-map) | 代码理解层 — 让 Agent 看懂代码结构与依赖关系 | `Python` | — | 2026-12-21 |
+| 28 | [axima-agent-mem](https://github.com/alanchan-io/axima-agent-mem) | 跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON | `Python` | — | 2026-12-21 |
+| 29 | [axima-agent-guard](https://github.com/alanchan-io/axima-agent-guard) | 隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单 | `Python` | — | 2026-12-21 |
+| 30 | [axima-agent-wire](https://github.com/alanchan-io/axima-agent-wire) | 模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制 | `Python` | — | 2026-12-21 |
+| 31 | [axima-agent-kit](https://github.com/alanchan-io/axima-agent-kit) | 通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度 | `Python` | — | 2026-12-21 |
 | 32 | [axima-agent](https://github.com/alanchan-io/axima-agent) | Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI | `Python` | — | 2026-12-21 |
 | 33 | [Axima](https://github.com/alanchan-io/Axima) | Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack | — | — | 2026-12-21 |
 | 34 | [Axima-RT](https://github.com/alanchan-io/Axima-RT) | PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library | `JavaScript` | — | 2026-12-20 |
