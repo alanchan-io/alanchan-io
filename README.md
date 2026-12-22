@@ -1,12 +1,14 @@
 <div align="center">
 
-# Alan
+# Alan Chan (@alanchan-io) — Axima
 
-Open-source developer · lightweight, reliable, verifiable tools
+Open-source developer · AI agents, verifiable context compression & WebGPU
+
+AI agents · verifiable context compression · WebGPU / PrismRT · local-first tools
 
 <a href="#user-content-zh-cn">简体中文</a> · <a href="#user-content-zh-tw">繁體中文</a> · <a href="#user-content-en">English</a> · <a href="#user-content-ja">日本語</a>
 
-<a href="mailto:38_newel_ditto@icloud.com">38_newel_ditto@icloud.com</a>
+<a href="mailto:38_newel_ditto@icloud.com">38_newel_ditto@icloud.com</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan-io.github.io/">alanchan-io.github.io</a>
 
 </div>
 
@@ -16,7 +18,7 @@ Open-source developer · lightweight, reliable, verifiable tools
 
 ## 简体中文
 
-你好，我是 Alan，一名独立开发者，已开源 **59 个原创项目**。
+你好，我是 Alan Chan（@alanchan-io），一名独立开发者，已开源 **100 个公开项目**，其中包括 **74 个 AXIMA 模块**。
 
 我的兴趣横跨三条主线：**AI Agent 与可验证上下文压缩**（Python）、**WebGPU 实时图形渲染**（JavaScript + WGSL，零依赖的路径追踪、后处理、程序化几何与材质），以及**本地优先的桌面与网页工具**（C# / C / Python / TypeScript / Astro）——从 Windows 小工具、剪贴板与文件管理，到日语学习、电子书库与中英翻译。
 
@@ -36,6 +38,24 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
+### [axima-compress](https://github.com/alanchan-io/axima-compress)
+
+Axima 统一可验证压缩 — Flux 机制加代码／文档／数据适配器
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
+
+### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
+
+PrismRT — 零依赖 WebGPU 混合光栅加路径追踪 3D 渲染库
+
+`JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
+
+### [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer)
+
+渐进式 WebGPU 计算路径追踪器 — Uber BSDF、NEE 与多重重要性采样
+
+`WGSL` · [GitHub](https://github.com/alanchan-io/axima-rt-pathtracer)
+
 ### [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec)
 
 跨语言规格书 — 纯文档零代码，定义 Axima 系列的行为契约
@@ -50,7 +70,7 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 ## 繁體中文
 
-你好，我是 Alan，一名獨立開發者，已開源 **59 個原創專案**。
+你好，我是 Alan Chan（@alanchan-io），一名獨立開發者，已開源 **100 個公開專案**，其中包括 **74 個 AXIMA 模組**。
 
 我的興趣橫跨三條主線：**AI Agent 與可驗證脈絡壓縮**（Python）、**WebGPU 即時圖形渲染**（JavaScript + WGSL，零依賴的路徑追蹤、後處理、程序化幾何與材質），以及**本機優先的桌面與網頁工具**（C# / C / Python / TypeScript / Astro）——從 Windows 小工具、剪貼簿與檔案管理，到日語學習、電子書庫與中英翻譯。
 
@@ -70,6 +90,24 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
+### [axima-compress](https://github.com/alanchan-io/axima-compress)
+
+Axima 統一可驗證壓縮 — Flux 機制加程式碼／文件／資料適配器
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
+
+### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
+
+PrismRT — 零依賴 WebGPU 混合光柵加路徑追蹤 3D 渲染庫
+
+`JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
+
+### [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer)
+
+漸進式 WebGPU 運算路徑追蹤器 — Uber BSDF、NEE 與多重重要性採樣
+
+`WGSL` · [GitHub](https://github.com/alanchan-io/axima-rt-pathtracer)
+
 ### [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec)
 
 跨語言規格書 — 純文件零程式碼，定義 Axima 系列的行為契約
@@ -84,7 +122,7 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 ## English
 
-Hi, I'm Alan — an independent developer with **59 original open-source projects**.
+Hi, I'm Alan Chan (@alanchan-io) — an independent developer with **100 public open-source projects**, including **74 AXIMA modules**.
 
 My work spans three threads: **AI agents and verifiable context compression** (Python), **real-time WebGPU graphics** (JavaScript + WGSL — zero-dependency path tracing, post-processing, procedural geometry and materials), and **local-first desktop & web tools** (C# / C / Python / TypeScript / Astro) — from Windows utilities and clipboard/file management to Japanese study, an e-book library and bilingual translation.
 
@@ -104,6 +142,24 @@ Verifiable zero-model context compression — 63.1% detail retention on Compact-
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
+### [axima-compress](https://github.com/alanchan-io/axima-compress)
+
+Unified verifiable compression for Axima — Flux mechanism plus code, document and data adapters
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
+
+### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
+
+PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library
+
+`JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
+
+### [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer)
+
+Progressive WebGPU compute path tracer — Uber BSDF, next-event estimation and multiple importance sampling
+
+`WGSL` · [GitHub](https://github.com/alanchan-io/axima-rt-pathtracer)
+
 ### [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec)
 
 Cross-language specification — docs only, zero code, defining the behavioral contract of the Axima series
@@ -118,7 +174,7 @@ Cross-language specification — docs only, zero code, defining the behavioral c
 
 ## 日本語
 
-こんにちは、Alan です。個人開発者で、**59 のオリジナル・オープンソースプロジェクト**を公開しています。
+こんにちは、Alan Chan（@alanchan-io）です。個人開発者で、**100 の公開オープンソースプロジェクト**（うち **74 の AXIMA モジュール**）を公開しています。
 
 関心は三つの軸に広がっています。**AI エージェントと検証可能なコンテキスト圧縮**（Python）、**リアルタイム WebGPU グラフィックス**（JavaScript + WGSL — 依存ゼロのパストレーシング、ポストエフェクト、手続き型ジオメトリとマテリアル）、そして**ローカルファーストなデスクトップ／Web ツール**（C# / C / Python / TypeScript / Astro）——Windows ユーティリティやクリップボード・ファイル管理から、日本語学習、電子書庫、日英翻訳まで。
 
@@ -137,6 +193,24 @@ Axima メインエージェント — daily / coding / office の3シナリオ�
 検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 63.1% の詳細を保持（5888/9330、再現可能）
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
+
+### [axima-compress](https://github.com/alanchan-io/axima-compress)
+
+Axima の統一された検証可能な圧縮 — Flux 機構とコード／ドキュメント／データ用アダプタ
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
+
+### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
+
+PrismRT — 依存ゼロの WebGPU ハイブリッド・ラスタ＋パストレーシング 3D レンダリングライブラリ
+
+`JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
+
+### [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer)
+
+プログレッシブ WebGPU コンピュート・パストレーサー — Uber BSDF、NEE、多重重要度サンプリング
+
+`WGSL` · [GitHub](https://github.com/alanchan-io/axima-rt-pathtracer)
 
 ### [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec)
 
