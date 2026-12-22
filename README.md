@@ -16,7 +16,7 @@ Open-source developer · lightweight, reliable, verifiable tools
 
 ## 简体中文
 
-你好，我是 Alan，一名独立开发者，已开源 **59 个原创项目**。
+你好，我是 Alan，一名独立开发者。
 
 我的兴趣横跨三条主线：**AI Agent 与可验证上下文压缩**（Python）、**WebGPU 实时图形渲染**（JavaScript + WGSL，零依赖的路径追踪、后处理、程序化几何与材质），以及**本地优先的桌面与网页工具**（C# / C / Python / TypeScript / Astro）——从 Windows 小工具、剪贴板与文件管理，到日语学习、电子书库与中英翻译。
 
@@ -50,7 +50,7 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 ## 繁體中文
 
-你好，我是 Alan，一名獨立開發者，已開源 **59 個原創專案**。
+你好，我是 Alan，一名獨立開發者，已開源。
 
 我的興趣橫跨三條主線：**AI Agent 與可驗證脈絡壓縮**（Python）、**WebGPU 即時圖形渲染**（JavaScript + WGSL，零依賴的路徑追蹤、後處理、程序化幾何與材質），以及**本機優先的桌面與網頁工具**（C# / C / Python / TypeScript / Astro）——從 Windows 小工具、剪貼簿與檔案管理，到日語學習、電子書庫與中英翻譯。
 
