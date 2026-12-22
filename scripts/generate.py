@@ -30,14 +30,14 @@ import i18n  # noqa: E402
 USERNAME = "alanchan-io"
 OUT_FILE = "README.md"
 
-# 代表仓库：展示六个 AXIMA 系列项目（按名字精确匹配，顺序即展示顺序）
+# 代表仓库：跨三条线的六个项目，Axima 只是其中一条（按名字精确匹配，顺序即展示顺序）
 FEATURED = [
-    "axima-agent",
     "axima-agent-flux",
-    "axima-compress",
     "Axima-RT",
-    "axima-rt-pathtracer",
-    "axima-agent-spec",
+    "bitstudy",
+    "kotoba-dojo",
+    "axima-agent",
+    "axima-compress",
 ]
 
 # 这些仓库不上榜：profile 仓库自身、以及其他你不想展示的
@@ -434,11 +434,11 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
     return f"""<div align="center">
 
-# Alan Chan (@alanchan-io) — Axima
+# Alan Chan (@alanchan-io)
 
 {subtitle}
 
-AI agents · verifiable context compression · WebGPU / PrismRT · local-first tools
+Independent developer · open-source tools · AI & WebGPU experiments · learning projects (incl. Axima)
 
 {nav}
 

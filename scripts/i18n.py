@@ -74,29 +74,29 @@ INTRO = {
 
 UI = {
     "zh-cn": {
-        "title": "开源开发者 · AI Agent、可验证上下文压缩与 WebGPU",
-        "series_label": "AXIMA 开源系列",
+        "title": "独立开发者 · 开源工具、AI 与 WebGPU 实验、学习项目",
+        "series_label": "精选项目",
         "featured": "代表项目",
         "all_repos": "查看全部开源仓库",
         "footer": "每 15 分钟由 GitHub Actions 自动同步",
     },
     "zh-tw": {
-        "title": "開源開發者 · AI Agent、可驗證脈絡壓縮與 WebGPU",
-        "series_label": "AXIMA 開源系列",
+        "title": "獨立開發者 · 開源工具、AI 與 WebGPU 實驗、學習項目",
+        "series_label": "精選項目",
         "featured": "代表專案",
         "all_repos": "查看全部開源倉庫",
         "footer": "每 15 分鐘由 GitHub Actions 自動同步",
     },
     "en": {
-        "title": "Open-source developer · AI agents, verifiable context compression & WebGPU",
-        "series_label": "AXIMA open-source series",
+        "title": "Independent developer · open-source tools, AI & WebGPU experiments, learning projects",
+        "series_label": "Featured projects",
         "featured": "Featured Projects",
         "all_repos": "View all repositories",
         "footer": "Auto-synced every 15 min by GitHub Actions",
     },
     "ja": {
-        "title": "オープンソース開発者 · AI エージェント、検証可能な圧縮、WebGPU",
-        "series_label": "AXIMA オープンソース・シリーズ",
+        "title": "独立開発者 · オープンソースツール、AI と WebGPU の実験、学習プロジェクト",
+        "series_label": "注目のプロジェクト",
         "featured": "注目プロジェクト",
         "all_repos": "すべてのリポジトリを見る",
         "footer": "GitHub Actions が 15 分ごとに自動同期",
