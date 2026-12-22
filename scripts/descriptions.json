@@ -183,10 +183,12 @@
     "ja": "Axima の統一された検証可能な圧縮 — Flux 機構とコード／ドキュメント／データ用アダプタ"
   },
   "Axima-RT": {
-    "zh-cn": "PrismRT — 零依赖 WebGPU 混合光栅加路径追踪 3D 渲染库",
-    "zh-tw": "PrismRT — 零依賴 WebGPU 混合光柵加路徑追蹤 3D 渲染庫",
+    "zh-cn": "PrismRT — 无依赖WebGPU混合光栅+路径追踪3D渲染库",
+    "zh-tw": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
     "en": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
-    "ja": "PrismRT — 依存ゼロの WebGPU ハイブリッド・ラスタ＋パストレーシング 3D レンダリングライブラリ"
+    "ja": "PrismRT — ゼロ依存性 WebGPU ハイブリッド光栅化 + パストレーシング 3Dレンダリングライブラリ",
+    "_source": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+    "_draft": true
   },
   "axima-rt-pathtracer": {
     "zh-cn": "渐进式 WebGPU 计算路径追踪器 — Uber BSDF、NEE 与多重重要性采样",
