@@ -1,10 +1,10 @@
 <div align="center">
 
-# Alan Chan (@alanchan-io) — Axima
+# Alan Chan (@alanchan-io)
 
-Open-source developer · AI agents, verifiable context compression & WebGPU
+Independent developer · open-source tools, AI & WebGPU experiments, learning projects
 
-AI agents · verifiable context compression · WebGPU / PrismRT · local-first tools
+Independent developer · open-source tools · AI & WebGPU experiments · learning projects (incl. Axima)
 
 <a href="#user-content-zh-cn">简体中文</a> · <a href="#user-content-zh-tw">繁體中文</a> · <a href="#user-content-en">English</a> · <a href="#user-content-ja">日本語</a>
 
@@ -24,13 +24,7 @@ AI agents · verifiable context compression · WebGPU / PrismRT · local-first t
 
 我偏爱**零依赖、可离线、多语言界面（简中 / 繁中 / 英 / 日）**的设计，相信工具应当轻量、可靠、可验证。下面是我维护的 **AXIMA 开源系列**（全部免费、开放源代码）；除此之外还有不少独立小工具，欢迎查看我的全部仓库。
 
-### <img src="assets/logo.png" width="28" alt="AXIMA" /> AXIMA 开源系列
-
-### [axima-agent](https://github.com/alanchan-io/axima-agent)
-
-Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工具循环、MCP、可验证压缩与 WebUI
-
-`Python` · [GitHub](https://github.com/alanchan-io/axima-agent)
+### <img src="assets/logo.png" width="28" alt="AXIMA" /> 精选项目
 
 ### [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
 
@@ -38,29 +32,35 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
-### [axima-compress](https://github.com/alanchan-io/axima-compress)
-
-Axima 统一可验证压缩 — Flux 机制加代码／文档／数据适配器
-
-`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
-
 ### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
 
 PrismRT — 零依赖 WebGPU 混合光栅加路径追踪 3D 渲染库
 
 `JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
 
-### [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer)
+### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
-渐进式 WebGPU 计算路径追踪器 — Uber BSDF、NEE 与多重重要性采样
+位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。
 
-`WGSL` · [GitHub](https://github.com/alanchan-io/axima-rt-pathtracer)
+`Astro` · [GitHub](https://github.com/alanchan-io/bitstudy)
 
-### [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec)
+### [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo)
 
-跨语言规格书 — 纯文档零代码，定义 Axima 系列的行为契约
+日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页
 
-— · [GitHub](https://github.com/alanchan-io/axima-agent-spec)
+`Python` · [GitHub](https://github.com/alanchan-io/kotoba-dojo)
+
+### [axima-agent](https://github.com/alanchan-io/axima-agent)
+
+Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工具循环、MCP、可验证压缩与 WebUI
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-agent)
+
+### [axima-compress](https://github.com/alanchan-io/axima-compress)
+
+Axima 统一可验证压缩 — Flux 机制加代码／文档／数据适配器
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
 
 [查看全部开源仓库](https://github.com/alanchan-io?tab=repositories)
 
@@ -76,13 +76,7 @@ PrismRT — 零依赖 WebGPU 混合光栅加路径追踪 3D 渲染库
 
 我偏愛**零依賴、可離線、多語言介面（簡中 / 繁中 / 英 / 日）**的設計，相信工具應當輕量、可靠、可驗證。以下是我維護的 **AXIMA 開源系列**（全部免費、開放原始碼）；除此之外還有不少獨立小工具，歡迎查看我的全部倉庫。
 
-### <img src="assets/logo.png" width="28" alt="AXIMA" /> AXIMA 開源系列
-
-### [axima-agent](https://github.com/alanchan-io/axima-agent)
-
-Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工具迴圈、MCP、可驗證壓縮與 WebUI
-
-`Python` · [GitHub](https://github.com/alanchan-io/axima-agent)
+### <img src="assets/logo.png" width="28" alt="AXIMA" /> 精選項目
 
 ### [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
 
@@ -90,29 +84,35 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
-### [axima-compress](https://github.com/alanchan-io/axima-compress)
-
-Axima 統一可驗證壓縮 — Flux 機制加程式碼／文件／資料適配器
-
-`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
-
 ### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
 
 PrismRT — 零依賴 WebGPU 混合光柵加路徑追蹤 3D 渲染庫
 
 `JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
 
-### [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer)
+### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
-漸進式 WebGPU 運算路徑追蹤器 — Uber BSDF、NEE 與多重重要性採樣
+位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。
 
-`WGSL` · [GitHub](https://github.com/alanchan-io/axima-rt-pathtracer)
+`Astro` · [GitHub](https://github.com/alanchan-io/bitstudy)
 
-### [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec)
+### [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo)
 
-跨語言規格書 — 純文件零程式碼，定義 Axima 系列的行為契約
+日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁
 
-— · [GitHub](https://github.com/alanchan-io/axima-agent-spec)
+`Python` · [GitHub](https://github.com/alanchan-io/kotoba-dojo)
+
+### [axima-agent](https://github.com/alanchan-io/axima-agent)
+
+Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工具迴圈、MCP、可驗證壓縮與 WebUI
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-agent)
+
+### [axima-compress](https://github.com/alanchan-io/axima-compress)
+
+Axima 統一可驗證壓縮 — Flux 機制加程式碼／文件／資料適配器
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
 
 [查看全部開源倉庫](https://github.com/alanchan-io?tab=repositories)
 
@@ -128,13 +128,7 @@ My work spans three threads: **AI agents and verifiable context compression** (P
 
 I favour **zero-dependency, offline-capable, multi-language (Simplified Chinese / Traditional Chinese / English / Japanese)** designs, and believe tools should be lightweight, reliable and verifiable. Below are the **AXIMA open-source series** I maintain (all free, all open source) — plus plenty of standalone utilities, so feel free to browse all my repos.
 
-### <img src="assets/logo.png" width="28" alt="AXIMA" /> AXIMA open-source series
-
-### [axima-agent](https://github.com/alanchan-io/axima-agent)
-
-Axima main agent — independent agents for daily / coding / office, tool loop, MCP, verifiable compression and WebUI
-
-`Python` · [GitHub](https://github.com/alanchan-io/axima-agent)
+### <img src="assets/logo.png" width="28" alt="AXIMA" /> Featured projects
 
 ### [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
 
@@ -142,29 +136,35 @@ Verifiable zero-model context compression — 63.1% detail retention on Compact-
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
-### [axima-compress](https://github.com/alanchan-io/axima-compress)
-
-Unified verifiable compression for Axima — Flux mechanism plus code, document and data adapters
-
-`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
-
 ### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
 
 PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library
 
 `JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
 
-### [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer)
+### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
-Progressive WebGPU compute path tracer — Uber BSDF, next-event estimation and multiple importance sampling
+BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.
 
-`WGSL` · [GitHub](https://github.com/alanchan-io/axima-rt-pathtracer)
+`Astro` · [GitHub](https://github.com/alanchan-io/bitstudy)
 
-### [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec)
+### [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo)
 
-Cross-language specification — docs only, zero code, defining the behavioral contract of the Axima series
+Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use
 
-— · [GitHub](https://github.com/alanchan-io/axima-agent-spec)
+`Python` · [GitHub](https://github.com/alanchan-io/kotoba-dojo)
+
+### [axima-agent](https://github.com/alanchan-io/axima-agent)
+
+Axima main agent — independent agents for daily / coding / office, tool loop, MCP, verifiable compression and WebUI
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-agent)
+
+### [axima-compress](https://github.com/alanchan-io/axima-compress)
+
+Unified verifiable compression for Axima — Flux mechanism plus code, document and data adapters
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
 
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
 
@@ -180,13 +180,7 @@ Cross-language specification — docs only, zero code, defining the behavioral c
 
 **依存ゼロ・オフライン対応・多言語 UI（簡体字／繁体字／英語／日本語）**の設計を好み、ツールは軽量で信頼でき、検証可能であるべきだと考えています。以下は私が保守する **AXIMA オープンソース・シリーズ**（すべて無料・オープンソース）です。そのほかにも多くの独立ツールがありますので、全リポジトリもご覧ください。
 
-### <img src="assets/logo.png" width="28" alt="AXIMA" /> AXIMA オープンソース・シリーズ
-
-### [axima-agent](https://github.com/alanchan-io/axima-agent)
-
-Axima メインエージェント — daily / coding / office の3シナリオ、ツールループ、MCP、検証可能な圧縮、WebUI
-
-`Python` · [GitHub](https://github.com/alanchan-io/axima-agent)
+### <img src="assets/logo.png" width="28" alt="AXIMA" /> 注目のプロジェクト
 
 ### [axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
 
@@ -194,29 +188,35 @@ Axima メインエージェント — daily / coding / office の3シナリオ�
 
 `HTML` · [GitHub](https://github.com/alanchan-io/axima-agent-flux)
 
-### [axima-compress](https://github.com/alanchan-io/axima-compress)
-
-Axima の統一された検証可能な圧縮 — Flux 機構とコード／ドキュメント／データ用アダプタ
-
-`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
-
 ### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
 
 PrismRT — 依存ゼロの WebGPU ハイブリッド・ラスタ＋パストレーシング 3D レンダリングライブラリ
 
 `JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
 
-### [axima-rt-pathtracer](https://github.com/alanchan-io/axima-rt-pathtracer)
+### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
-プログレッシブ WebGPU コンピュート・パストレーサー — Uber BSDF、NEE、多重重要度サンプリング
+位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。
 
-`WGSL` · [GitHub](https://github.com/alanchan-io/axima-rt-pathtracer)
+`Astro` · [GitHub](https://github.com/alanchan-io/bitstudy)
 
-### [axima-agent-spec](https://github.com/alanchan-io/axima-agent-spec)
+### [kotoba-dojo](https://github.com/alanchan-io/kotoba-dojo)
 
-クロス言語仕様書 — ドキュメントのみ・コードなし、Axima シリーズの動作契約を定義
+日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ
 
-— · [GitHub](https://github.com/alanchan-io/axima-agent-spec)
+`Python` · [GitHub](https://github.com/alanchan-io/kotoba-dojo)
+
+### [axima-agent](https://github.com/alanchan-io/axima-agent)
+
+Axima メインエージェント — daily / coding / office の3シナリオ、ツールループ、MCP、検証可能な圧縮、WebUI
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-agent)
+
+### [axima-compress](https://github.com/alanchan-io/axima-compress)
+
+Axima の統一された検証可能な圧縮 — Flux 機構とコード／ドキュメント／データ用アダプタ
+
+`Python` · [GitHub](https://github.com/alanchan-io/axima-compress)
 
 [すべてのリポジトリを見る](https://github.com/alanchan-io?tab=repositories)
 
