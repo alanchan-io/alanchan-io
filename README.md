@@ -16,7 +16,7 @@ Open-source developer · lightweight, reliable, verifiable tools
 
 ## 简体中文
 
-你好，我是 Alan，一名独立开发者。
+你好，我是 Alan，一名独立开发者，已开源 **59 个原创项目**。
 
 我的兴趣横跨三条主线：**AI Agent 与可验证上下文压缩**（Python）、**WebGPU 实时图形渲染**（JavaScript + WGSL，零依赖的路径追踪、后处理、程序化几何与材质），以及**本地优先的桌面与网页工具**（C# / C / Python / TypeScript / Astro）——从 Windows 小工具、剪贴板与文件管理，到日语学习、电子书库与中英翻译。
 
@@ -50,7 +50,7 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 ## 繁體中文
 
-你好，我是 Alan，一名獨立開發者，已開源。
+你好，我是 Alan，一名獨立開發者，已開源 **59 個原創專案**。
 
 我的興趣橫跨三條主線：**AI Agent 與可驗證脈絡壓縮**（Python）、**WebGPU 即時圖形渲染**（JavaScript + WGSL，零依賴的路徑追蹤、後處理、程序化幾何與材質），以及**本機優先的桌面與網頁工具**（C# / C / Python / TypeScript / Astro）——從 Windows 小工具、剪貼簿與檔案管理，到日語學習、電子書庫與中英翻譯。
 
@@ -84,7 +84,7 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 ## English
 
-Hi, I'm Alan — an independent developer.
+Hi, I'm Alan — an independent developer with **59 original open-source projects**.
 
 My work spans three threads: **AI agents and verifiable context compression** (Python), **real-time WebGPU graphics** (JavaScript + WGSL — zero-dependency path tracing, post-processing, procedural geometry and materials), and **local-first desktop & web tools** (C# / C / Python / TypeScript / Astro) — from Windows utilities and clipboard/file management to Japanese study, an e-book library and bilingual translation.
 
@@ -118,7 +118,7 @@ Cross-language specification — docs only, zero code, defining the behavioral c
 
 ## 日本語
 
-こんにちは、Alan です。個人開発者で。
+こんにちは、Alan です。個人開発者で、**59 のオリジナル・オープンソースプロジェクト**を公開しています。
 
 関心は三つの軸に広がっています。**AI エージェントと検証可能なコンテキスト圧縮**（Python）、**リアルタイム WebGPU グラフィックス**（JavaScript + WGSL — 依存ゼロのパストレーシング、ポストエフェクト、手続き型ジオメトリとマテリアル）、そして**ローカルファーストなデスクトップ／Web ツール**（C# / C / Python / TypeScript / Astro）——Windows ユーティリティやクリップボード・ファイル管理から、日本語学習、電子書庫、日英翻訳まで。
 
