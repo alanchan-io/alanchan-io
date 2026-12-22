@@ -30,8 +30,15 @@ import i18n  # noqa: E402
 USERNAME = "alanchan-io"
 OUT_FILE = "README.md"
 
-# 代表仓库：只展示这三个 AXIMA 系列项目（按名字精确匹配，顺序即展示顺序）
-FEATURED = ["axima-agent", "axima-agent-flux", "axima-agent-spec"]
+# 代表仓库：展示六个 AXIMA 系列项目（按名字精确匹配，顺序即展示顺序）
+FEATURED = [
+    "axima-agent",
+    "axima-agent-flux",
+    "axima-compress",
+    "Axima-RT",
+    "axima-rt-pathtracer",
+    "axima-agent-spec",
+]
 
 # 这些仓库不上榜：profile 仓库自身、以及其他你不想展示的
 # 要在清单里隐藏某个仓库，把它的名字（小写）加进下面这个集合即可。
@@ -384,8 +391,8 @@ def sync_translations(repos, descs):
     return dirty
 
 
-def build_readme(repos, descs):
-    """极简 profile：logo + 自我介绍 + 三个代表仓库卡片（四语言）。"""
+def build_readme(repos, descs, repo_count=0, axima_count=0):
+    """极简 profile：logo + 自我介绍 + 代表仓库卡片（四语言）。"""
     # GitHub 会给 HTML 锚点 id 加上 user-content- 前缀，链接必须照着写
     nav = " · ".join(
         f'<a href="#user-content-{code}">{i18n.LANG_LABEL[code]}</a>'
@@ -415,7 +422,7 @@ def build_readme(repos, descs):
         blocks.append(
             f'<a id="{code}"></a>\n\n'
             f"## {i18n.LANG_LABEL[code]}\n\n"
-            f"{i18n.INTRO[code]}\n\n"
+            f"{i18n.INTRO[code].format(repo_count=repo_count, axima_count=axima_count)}\n\n"
             f"### <img src=\"assets/logo.png\" width=\"28\" alt=\"AXIMA\" /> {ui['series_label']}\n\n"
             + "\n\n".join(cards)
             + f"\n\n[{ui['all_repos']}](https://github.com/{USERNAME}?tab=repositories)"
@@ -427,13 +434,15 @@ def build_readme(repos, descs):
 
     return f"""<div align="center">
 
-# Alan
+# Alan Chan (@alanchan-io) — Axima
 
 {subtitle}
 
+AI agents · verifiable context compression · WebGPU / PrismRT · local-first tools
+
 {nav}
 
-<a href="mailto:{email}">{email}</a>
+<a href="mailto:{email}">{email}</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan-io.github.io/">alanchan-io.github.io</a>
 
 </div>
 
@@ -451,13 +460,15 @@ def main():
     # 只抓三个代表仓库；其余仓库不展示。
     # 保留 private / fork 过滤，避免误把不该公开的仓库写进 README。
     wanted = set(FEATURED)
-    repos = [
-        r
-        for r in fetch_all_repos()
-        if r["name"] in wanted
-        and not r.get("fork")
-        and not r.get("private")
+    all_repos = fetch_all_repos()
+    public_repos = [
+        r for r in all_repos if not r.get("fork") and not r.get("private")
     ]
+    repo_count = len(public_repos)
+    axima_count = sum(
+        1 for r in public_repos if r["name"].lower().startswith("axima")
+    )
+    repos = [r for r in public_repos if r["name"] in wanted]
 
     descs = load_descriptions()
 
@@ -467,7 +478,7 @@ def main():
         if sync_translations(repos, descs):
             save_descriptions(descs)
 
-    content = build_readme(repos, descs)
+    content = build_readme(repos, descs, repo_count, axima_count)
 
     if os.path.exists(OUT_FILE):
         with open(OUT_FILE, encoding="utf-8") as f:
