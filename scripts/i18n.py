@@ -16,7 +16,7 @@ LANG_LABEL = {
 # 自我介绍（四语言）。想改措辞直接改这里，不会被自动生成覆盖。
 INTRO = {
     "zh-cn": (
-        "你好，我是 Alan，一名独立开发者，已开源 **59 个原创项目**。\n\n"
+        "你好，我是 Alan Chan（@alanchan-io），一名独立开发者，已开源 **{repo_count} 个公开项目**，其中包括 **{axima_count} 个 AXIMA 模块**。\n\n"
         "我的兴趣横跨三条主线：**AI Agent 与可验证上下文压缩**（Python）、"
         "**WebGPU 实时图形渲染**（JavaScript + WGSL，零依赖的路径追踪、"
         "后处理、程序化几何与材质），以及**本地优先的桌面与网页工具**"
@@ -27,7 +27,7 @@ INTRO = {
         "（全部免费、开放源代码）；除此之外还有不少独立小工具，欢迎查看我的全部仓库。"
     ),
     "zh-tw": (
-        "你好，我是 Alan，一名獨立開發者，已開源 **59 個原創專案**。\n\n"
+        "你好，我是 Alan Chan（@alanchan-io），一名獨立開發者，已開源 **{repo_count} 個公開專案**，其中包括 **{axima_count} 個 AXIMA 模組**。\n\n"
         "我的興趣橫跨三條主線：**AI Agent 與可驗證脈絡壓縮**（Python）、"
         "**WebGPU 即時圖形渲染**（JavaScript + WGSL，零依賴的路徑追蹤、"
         "後處理、程序化幾何與材質），以及**本機優先的桌面與網頁工具**"
@@ -38,8 +38,9 @@ INTRO = {
         "（全部免費、開放原始碼）；除此之外還有不少獨立小工具，歡迎查看我的全部倉庫。"
     ),
     "en": (
-        "Hi, I'm Alan — an independent developer with **59 original open-source "
-        "projects**.\n\n"
+        "Hi, I'm Alan Chan (@alanchan-io) — an independent developer with "
+        "**{repo_count} public open-source projects**, including "
+        "**{axima_count} AXIMA modules**.\n\n"
         "My work spans three threads: **AI agents and verifiable context "
         "compression** (Python), **real-time WebGPU graphics** (JavaScript + "
         "WGSL — zero-dependency path tracing, post-processing, procedural "
@@ -54,8 +55,9 @@ INTRO = {
         "— plus plenty of standalone utilities, so feel free to browse all my repos."
     ),
     "ja": (
-        "こんにちは、Alan です。個人開発者で、**59 のオリジナル・オープンソース"
-        "プロジェクト**を公開しています。\n\n"
+        "こんにちは、Alan Chan（@alanchan-io）です。個人開発者で、"
+        "**{repo_count} の公開オープンソースプロジェクト**（うち "
+        "**{axima_count} の AXIMA モジュール**）を公開しています。\n\n"
         "関心は三つの軸に広がっています。**AI エージェントと検証可能なコンテキスト"
         "圧縮**（Python）、**リアルタイム WebGPU グラフィックス**（JavaScript + "
         "WGSL — 依存ゼロのパストレーシング、ポストエフェクト、手続き型ジオメトリと"
@@ -72,28 +74,28 @@ INTRO = {
 
 UI = {
     "zh-cn": {
-        "title": "开源开发者 · 轻量、可靠、可验证的工具",
+        "title": "开源开发者 · AI Agent、可验证上下文压缩与 WebGPU",
         "series_label": "AXIMA 开源系列",
         "featured": "代表项目",
         "all_repos": "查看全部开源仓库",
         "footer": "每 15 分钟由 GitHub Actions 自动同步",
     },
     "zh-tw": {
-        "title": "開源開發者 · 輕量、可靠、可驗證的工具",
+        "title": "開源開發者 · AI Agent、可驗證脈絡壓縮與 WebGPU",
         "series_label": "AXIMA 開源系列",
         "featured": "代表專案",
         "all_repos": "查看全部開源倉庫",
         "footer": "每 15 分鐘由 GitHub Actions 自動同步",
     },
     "en": {
-        "title": "Open-source developer · lightweight, reliable, verifiable tools",
+        "title": "Open-source developer · AI agents, verifiable context compression & WebGPU",
         "series_label": "AXIMA open-source series",
         "featured": "Featured Projects",
         "all_repos": "View all repositories",
         "footer": "Auto-synced every 15 min by GitHub Actions",
     },
     "ja": {
-        "title": "オープンソース開発者 · 軽量で信頼できるツール",
+        "title": "オープンソース開発者 · AI エージェント、検証可能な圧縮、WebGPU",
         "series_label": "AXIMA オープンソース・シリーズ",
         "featured": "注目プロジェクト",
         "all_repos": "すべてのリポジトリを見る",
