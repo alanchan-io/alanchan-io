@@ -84,7 +84,7 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 ## English
 
-Hi, I'm Alan — an independent developer with **59 original open-source projects**.
+Hi, I'm Alan — an independent developer.
 
 My work spans three threads: **AI agents and verifiable context compression** (Python), **real-time WebGPU graphics** (JavaScript + WGSL — zero-dependency path tracing, post-processing, procedural geometry and materials), and **local-first desktop & web tools** (C# / C / Python / TypeScript / Astro) — from Windows utilities and clipboard/file management to Japanese study, an e-book library and bilingual translation.
 
@@ -118,7 +118,7 @@ Cross-language specification — docs only, zero code, defining the behavioral c
 
 ## 日本語
 
-こんにちは、Alan です。個人開発者で、**59 のオリジナル・オープンソースプロジェクト**を公開しています。
+こんにちは、Alan です。個人開発者で。
 
 関心は三つの軸に広がっています。**AI エージェントと検証可能なコンテキスト圧縮**（Python）、**リアルタイム WebGPU グラフィックス**（JavaScript + WGSL — 依存ゼロのパストレーシング、ポストエフェクト、手続き型ジオメトリとマテリアル）、そして**ローカルファーストなデスクトップ／Web ツール**（C# / C / Python / TypeScript / Astro）——Windows ユーティリティやクリップボード・ファイル管理から、日本語学習、電子書庫、日英翻訳まで。
 
