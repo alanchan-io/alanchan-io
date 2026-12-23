@@ -18,19 +18,13 @@ Independent developer · open-source tools · AI & WebGPU experiments · learnin
 
 ## 简体中文
 
-你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者，还在学习中，只有基础。已开源 **29 个公开项目**，其中包括 **3 个 AXIMA 模块**。
+你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者，还在学习中，只有基础。已开源 **26 个公开项目**，其中包括 **0 个 AXIMA 模块**。
 
 我做的东西比较杂：**本地优先的小工具**、**学习类项目**（日语学习、电子书库、中英翻译）、文章记录，以及 **AI 与 WebGPU 方面的实验**（其中包括 Axima 系列——上下文压缩、Agent 与 PrismRT 渲染）。
 
 我偏爱**零依赖、可离线、多语言界面**的设计，相信工具应当轻量、可靠。下面是几个精选项目，欢迎查看我的全部仓库。
 
 ### <img src="assets/logo.png" width="28" alt="AXIMA" /> 精选项目
-
-### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
-
-PrismRT — 无依赖WebGPU混合光栅+路径追踪3D渲染库
-
-`JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
@@ -52,19 +46,13 @@ PrismRT — 无依赖WebGPU混合光栅+路径追踪3D渲染库
 
 ## 繁體中文
 
-你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者，還在學習中，只有基礎。已開源 **29 個公開專案**，其中包括 **3 個 AXIMA 模組**。
+你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者，還在學習中，只有基礎。已開源 **26 個公開專案**，其中包括 **0 個 AXIMA 模組**。
 
 我做的東西比較雜：**本機優先的小工具**、**學習類項目**（日語學習、電子書庫、中英翻譯）、文章記錄，以及 **AI 與 WebGPU 方面的實驗**（其中包括 Axima 系列——脈絡壓縮、Agent 與 PrismRT 渲染）。
 
 我偏愛**零依賴、可離線、多語言介面**的設計，相信工具應當輕量、可靠。以下是幾個精選項目，歡迎查看我的全部倉庫。
 
 ### <img src="assets/logo.png" width="28" alt="AXIMA" /> 精選項目
-
-### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
-
-PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library
-
-`JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
@@ -86,19 +74,13 @@ PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering lib
 
 ## English
 
-Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau, still learning, with just the basics. I have **29 public open-source projects**, including **3 AXIMA modules**.
+Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau, still learning, with just the basics. I have **26 public open-source projects**, including **0 AXIMA modules**.
 
 My projects are a mix: **local-first small tools**, **learning projects** (Japanese study, an e-book library, bilingual translation), articles, and **AI & WebGPU experiments** — including the Axima series (context compression, agents and PrismRT rendering).
 
 I favour **zero-dependency, offline-capable, multi-language** designs and believe tools should be lightweight and reliable. A few featured projects are below; feel free to browse all my repos.
 
 ### <img src="assets/logo.png" width="28" alt="AXIMA" /> Featured projects
-
-### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
-
-PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library
-
-`JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
@@ -120,19 +102,13 @@ Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), I
 
 ## 日本語
 
-こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者で、まだ勉強中、基礎レベルです。**29 の公開オープンソースプロジェクト**（うち **3 の AXIMA モジュール**）を公開しています。
+こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者で、まだ勉強中、基礎レベルです。**26 の公開オープンソースプロジェクト**（うち **0 の AXIMA モジュール**）を公開しています。
 
 作っているものは様々です。**ローカルファーストな小ツール**、**学習系プロジェクト**（日本語学習、電子書庫、日英翻訳）、記事、そして **AI と WebGPU の実験**（Axima シリーズを含む——コンテキスト圧縮、エージェント、PrismRT レンダリング）。
 
 **依存ゼロ・オフライン対応・多言語 UI** の設計を好み、ツールは軽量で信頼できるべきだと考えています。以下は注目のプロジェクトです。全リポジトリもご覧ください。
 
 ### <img src="assets/logo.png" width="28" alt="AXIMA" /> 注目のプロジェクト
-
-### [Axima-RT](https://github.com/alanchan-io/Axima-RT)
-
-PrismRT — ゼロ依存性 WebGPU ハイブリッド光栅化 + パストレーシング 3Dレンダリングライブラリ
-
-`JavaScript` · [GitHub](https://github.com/alanchan-io/Axima-RT)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
