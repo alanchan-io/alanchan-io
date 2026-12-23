@@ -102,19 +102,28 @@ def api_get(url):
         return json.load(resp)
 
 
+ORG = "axima-io"  # Axima 系列已搬入團體，計數同精選要一併掃
+
+
 def fetch_all_repos():
-    """用 /users/{name}/repos 而不是 /user/repos —— 后者在 Actions 里返回的是 bot 自己的仓库。"""
-    repos, page = [], 1
-    while True:
-        url = (
-            f"https://api.github.com/users/{USERNAME}/repos"
-            f"?per_page=100&page={page}&sort=updated&type=owner"
-        )
-        batch = api_get(url)
-        repos.extend(batch)
-        if len(batch) < 100:
-            break
-        page += 1
+    """用 /users/{name}/repos 而不是 /user/repos —— 后者在 Actions 里返回的是 bot 自己的仓库。
+    另掃 axima-io 團體（Axima 系列新家），合併後去重。"""
+    repos, seen = [], set()
+    for base in (f"users/{USERNAME}", f"orgs/{ORG}"):
+        page = 1
+        while True:
+            url = (
+                f"https://api.github.com/{base}/repos"
+                f"?per_page=100&page={page}&sort=updated&type=owner"
+            )
+            batch = api_get(url)
+            for r in batch:
+                if r["full_name"] not in seen:
+                    seen.add(r["full_name"])
+                    repos.append(r)
+            if len(batch) < 100:
+                break
+            page += 1
     return repos
 
 
@@ -462,7 +471,11 @@ def main():
     wanted = set(FEATURED)
     all_repos = fetch_all_repos()
     public_repos = [
-        r for r in all_repos if not r.get("fork") and not r.get("private")
+        r
+        for r in all_repos
+        if not r.get("fork")
+        and not r.get("private")
+        and r["name"].lower() not in EXCLUDE
     ]
     repo_count = len(public_repos)
     axima_count = sum(
