@@ -32,12 +32,6 @@ Independent developer · open-source tools · AI & WebGPU experiments · learnin
 
 `HTML` · [GitHub](https://github.com/axima-io/axima-agent-flux)
 
-### [Axima-RT](https://github.com/axima-io/Axima-RT)
-
-PrismRT — 无依赖WebGPU混合光栅+路径追踪3D渲染库
-
-`JavaScript` · [GitHub](https://github.com/axima-io/Axima-RT)
-
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
 位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。
@@ -83,12 +77,6 @@ Axima 统一可验证压缩 — Flux 机制加代码／文档／数据适配器
 可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 63.1% 細節保留（5888/9330，可復現）
 
 `HTML` · [GitHub](https://github.com/axima-io/axima-agent-flux)
-
-### [Axima-RT](https://github.com/axima-io/Axima-RT)
-
-PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library
-
-`JavaScript` · [GitHub](https://github.com/axima-io/Axima-RT)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
@@ -136,12 +124,6 @@ Verifiable zero-model context compression — 63.1% detail retention on Compact-
 
 `HTML` · [GitHub](https://github.com/axima-io/axima-agent-flux)
 
-### [Axima-RT](https://github.com/axima-io/Axima-RT)
-
-PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library
-
-`JavaScript` · [GitHub](https://github.com/axima-io/Axima-RT)
-
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
 BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.
@@ -187,12 +169,6 @@ Unified verifiable compression for Axima — Flux mechanism plus code, document 
 検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 63.1% の詳細を保持（5888/9330、再現可能）
 
 `HTML` · [GitHub](https://github.com/axima-io/axima-agent-flux)
-
-### [Axima-RT](https://github.com/axima-io/Axima-RT)
-
-PrismRT — ゼロ依存性 WebGPU ハイブリッド光栅化 + パストレーシング 3Dレンダリングライブラリ
-
-`JavaScript` · [GitHub](https://github.com/axima-io/Axima-RT)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
