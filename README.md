@@ -18,19 +18,13 @@ Independent developer · open-source tools · AI & WebGPU experiments · learnin
 
 ## 简体中文
 
-你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者，还在学习中，只有基础。已开源 **125 个公开项目**，其中包括 **99 个 AXIMA 模块**。
+你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者，还在学习中，只有基础。已开源 **31 个公开项目**，其中包括 **5 个 AXIMA 模块**。
 
 我做的东西比较杂：**本地优先的小工具**、**学习类项目**（日语学习、电子书库、中英翻译）、文章记录，以及 **AI 与 WebGPU 方面的实验**（其中包括 Axima 系列——上下文压缩、Agent 与 PrismRT 渲染）。
 
 我偏爱**零依赖、可离线、多语言界面**的设计，相信工具应当轻量、可靠。下面是几个精选项目，欢迎查看我的全部仓库。
 
 ### <img src="assets/logo.png" width="28" alt="AXIMA" /> 精选项目
-
-### [axima-agent-flux](https://github.com/axima-io/axima-agent-flux)
-
-可验证的零模型上下文压缩 — Compact-Bench 官方数据默认配置下实测 63.1% 细节保留（5888/9330，可复现）
-
-`HTML` · [GitHub](https://github.com/axima-io/axima-agent-flux)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
@@ -50,12 +44,6 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 `Python` · [GitHub](https://github.com/axima-io/axima-agent)
 
-### [axima-compress](https://github.com/axima-io/axima-compress)
-
-Axima 统一可验证压缩 — Flux 机制加代码／文档／数据适配器
-
-`Python` · [GitHub](https://github.com/axima-io/axima-compress)
-
 [查看全部开源仓库](https://github.com/alanchan-io?tab=repositories)
 
 ---
@@ -64,19 +52,13 @@ Axima 统一可验证压缩 — Flux 机制加代码／文档／数据适配器
 
 ## 繁體中文
 
-你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者，還在學習中，只有基礎。已開源 **125 個公開專案**，其中包括 **99 個 AXIMA 模組**。
+你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者，還在學習中，只有基礎。已開源 **31 個公開專案**，其中包括 **5 個 AXIMA 模組**。
 
 我做的東西比較雜：**本機優先的小工具**、**學習類項目**（日語學習、電子書庫、中英翻譯）、文章記錄，以及 **AI 與 WebGPU 方面的實驗**（其中包括 Axima 系列——脈絡壓縮、Agent 與 PrismRT 渲染）。
 
 我偏愛**零依賴、可離線、多語言介面**的設計，相信工具應當輕量、可靠。以下是幾個精選項目，歡迎查看我的全部倉庫。
 
 ### <img src="assets/logo.png" width="28" alt="AXIMA" /> 精選項目
-
-### [axima-agent-flux](https://github.com/axima-io/axima-agent-flux)
-
-可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 63.1% 細節保留（5888/9330，可復現）
-
-`HTML` · [GitHub](https://github.com/axima-io/axima-agent-flux)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
@@ -96,12 +78,6 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 `Python` · [GitHub](https://github.com/axima-io/axima-agent)
 
-### [axima-compress](https://github.com/axima-io/axima-compress)
-
-Axima 統一可驗證壓縮 — Flux 機制加程式碼／文件／資料適配器
-
-`Python` · [GitHub](https://github.com/axima-io/axima-compress)
-
 [查看全部開源倉庫](https://github.com/alanchan-io?tab=repositories)
 
 ---
@@ -110,19 +86,13 @@ Axima 統一可驗證壓縮 — Flux 機制加程式碼／文件／資料適配�
 
 ## English
 
-Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau, still learning, with just the basics. I have **125 public open-source projects**, including **99 AXIMA modules**.
+Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau, still learning, with just the basics. I have **31 public open-source projects**, including **5 AXIMA modules**.
 
 My projects are a mix: **local-first small tools**, **learning projects** (Japanese study, an e-book library, bilingual translation), articles, and **AI & WebGPU experiments** — including the Axima series (context compression, agents and PrismRT rendering).
 
 I favour **zero-dependency, offline-capable, multi-language** designs and believe tools should be lightweight and reliable. A few featured projects are below; feel free to browse all my repos.
 
 ### <img src="assets/logo.png" width="28" alt="AXIMA" /> Featured projects
-
-### [axima-agent-flux](https://github.com/axima-io/axima-agent-flux)
-
-Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)
-
-`HTML` · [GitHub](https://github.com/axima-io/axima-agent-flux)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
@@ -142,12 +112,6 @@ Axima main agent — independent agents for daily / coding / office, tool loop, 
 
 `Python` · [GitHub](https://github.com/axima-io/axima-agent)
 
-### [axima-compress](https://github.com/axima-io/axima-compress)
-
-Unified verifiable compression for Axima — Flux mechanism plus code, document and data adapters
-
-`Python` · [GitHub](https://github.com/axima-io/axima-compress)
-
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
 
 ---
@@ -156,19 +120,13 @@ Unified verifiable compression for Axima — Flux mechanism plus code, document 
 
 ## 日本語
 
-こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者で、まだ勉強中、基礎レベルです。**125 の公開オープンソースプロジェクト**（うち **99 の AXIMA モジュール**）を公開しています。
+こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者で、まだ勉強中、基礎レベルです。**31 の公開オープンソースプロジェクト**（うち **5 の AXIMA モジュール**）を公開しています。
 
 作っているものは様々です。**ローカルファーストな小ツール**、**学習系プロジェクト**（日本語学習、電子書庫、日英翻訳）、記事、そして **AI と WebGPU の実験**（Axima シリーズを含む——コンテキスト圧縮、エージェント、PrismRT レンダリング）。
 
 **依存ゼロ・オフライン対応・多言語 UI** の設計を好み、ツールは軽量で信頼できるべきだと考えています。以下は注目のプロジェクトです。全リポジトリもご覧ください。
 
 ### <img src="assets/logo.png" width="28" alt="AXIMA" /> 注目のプロジェクト
-
-### [axima-agent-flux](https://github.com/axima-io/axima-agent-flux)
-
-検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 63.1% の詳細を保持（5888/9330、再現可能）
-
-`HTML` · [GitHub](https://github.com/axima-io/axima-agent-flux)
 
 ### [bitstudy](https://github.com/alanchan-io/bitstudy)
 
@@ -187,12 +145,6 @@ Unified verifiable compression for Axima — Flux mechanism plus code, document 
 Axima メインエージェント — daily / coding / office の3シナリオ、ツールループ、MCP、検証可能な圧縮、WebUI
 
 `Python` · [GitHub](https://github.com/axima-io/axima-agent)
-
-### [axima-compress](https://github.com/axima-io/axima-compress)
-
-Axima の統一された検証可能な圧縮 — Flux 機構とコード／ドキュメント／データ用アダプタ
-
-`Python` · [GitHub](https://github.com/axima-io/axima-compress)
 
 [すべてのリポジトリを見る](https://github.com/alanchan-io?tab=repositories)
 
