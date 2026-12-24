@@ -42,7 +42,7 @@ Independent developer · open-source tools · AI & WebGPU experiments · learnin
 
 Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工具循环、MCP、可验证压缩与 WebUI
 
-`Python` · [GitHub](https://github.com/axima-io/axima-agent)
+`HTML` · [GitHub](https://github.com/axima-io/axima-agent)
 
 [查看全部开源仓库](https://github.com/alanchan-io?tab=repositories)
 
@@ -76,7 +76,7 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工具迴圈、MCP、可驗證壓縮與 WebUI
 
-`Python` · [GitHub](https://github.com/axima-io/axima-agent)
+`HTML` · [GitHub](https://github.com/axima-io/axima-agent)
 
 [查看全部開源倉庫](https://github.com/alanchan-io?tab=repositories)
 
@@ -110,7 +110,7 @@ Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), I
 
 Axima main agent — independent agents for daily / coding / office, tool loop, MCP, verifiable compression and WebUI
 
-`Python` · [GitHub](https://github.com/axima-io/axima-agent)
+`HTML` · [GitHub](https://github.com/axima-io/axima-agent)
 
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
 
@@ -144,7 +144,7 @@ Axima main agent — independent agents for daily / coding / office, tool loop, 
 
 Axima メインエージェント — daily / coding / office の3シナリオ、ツールループ、MCP、検証可能な圧縮、WebUI
 
-`Python` · [GitHub](https://github.com/axima-io/axima-agent)
+`HTML` · [GitHub](https://github.com/axima-io/axima-agent)
 
 [すべてのリポジトリを見る](https://github.com/alanchan-io?tab=repositories)
 
