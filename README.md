@@ -18,7 +18,7 @@ Independent developer · open-source tools · AI & WebGPU experiments · learnin
 
 ## 简体中文
 
-你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者，还在学习中，只有基础。已开源 **32 个公开项目**，其中包括 **5 个 AXIMA 模块**。
+你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者，还在学习中，只有基础。已开源 **34 个公开项目**，其中包括 **5 个 AXIMA 模块**。
 
 我做的东西比较杂：**本地优先的小工具**、**学习类项目**（日语学习、电子书库、中英翻译）、文章记录，以及 **AI 与 WebGPU 方面的实验**（其中包括 Axima 系列——上下文压缩、Agent 与 PrismRT 渲染）。
 
@@ -52,7 +52,7 @@ Axima 主 Agent — 三场景（daily / coding / office）独立智能体、工�
 
 ## 繁體中文
 
-你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者，還在學習中，只有基礎。已開源 **32 個公開專案**，其中包括 **5 個 AXIMA 模組**。
+你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者，還在學習中，只有基礎。已開源 **34 個公開專案**，其中包括 **5 個 AXIMA 模組**。
 
 我做的東西比較雜：**本機優先的小工具**、**學習類項目**（日語學習、電子書庫、中英翻譯）、文章記錄，以及 **AI 與 WebGPU 方面的實驗**（其中包括 Axima 系列——脈絡壓縮、Agent 與 PrismRT 渲染）。
 
@@ -86,7 +86,7 @@ Axima 主 Agent — 三場景（daily / coding / office）獨立智慧體、工�
 
 ## English
 
-Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau, still learning, with just the basics. I have **32 public open-source projects**, including **5 AXIMA modules**.
+Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau, still learning, with just the basics. I have **34 public open-source projects**, including **5 AXIMA modules**.
 
 My projects are a mix: **local-first small tools**, **learning projects** (Japanese study, an e-book library, bilingual translation), articles, and **AI & WebGPU experiments** — including the Axima series (context compression, agents and PrismRT rendering).
 
@@ -120,7 +120,7 @@ Axima main agent — independent agents for daily / coding / office, tool loop, 
 
 ## 日本語
 
-こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者で、まだ勉強中、基礎レベルです。**32 の公開オープンソースプロジェクト**（うち **5 の AXIMA モジュール**）を公開しています。
+こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者で、まだ勉強中、基礎レベルです。**34 の公開オープンソースプロジェクト**（うち **5 の AXIMA モジュール**）を公開しています。
 
 作っているものは様々です。**ローカルファーストな小ツール**、**学習系プロジェクト**（日本語学習、電子書庫、日英翻訳）、記事、そして **AI と WebGPU の実験**（Axima シリーズを含む——コンテキスト圧縮、エージェント、PrismRT レンダリング）。
 
