@@ -8,7 +8,7 @@ Independent developer · open-source tools · AI & WebGPU experiments · learnin
 
 <a href="#user-content-zh-cn">简体中文</a> · <a href="#user-content-zh-tw">繁體中文</a> · <a href="#user-content-en">English</a> · <a href="#user-content-ja">日本語</a>
 
-<a href="mailto:38_newel_ditto@icloud.com">38_newel_ditto@icloud.com</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan-io.github.io/">alanchan-io.github.io</a>
+<a href="mailto:38_newel_ditto@icloud.com">38_newel_ditto@icloud.com</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan.is-a.dev/">alanchan.is-a.dev</a>
 
 </div>
 
