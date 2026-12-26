@@ -449,6 +449,10 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
 Independent developer · open-source tools · AI & WebGPU experiments · learning projects (incl. Axima)
 
+> 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」― 坂本龍馬
+>
+> “Let people say whatever they will about me; only I know what I am doing.” ― Ryoma Sakamoto
+
 {nav}
 
 <a href="mailto:{email}">{email}</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan-io.github.io/">alanchan-io.github.io</a>
