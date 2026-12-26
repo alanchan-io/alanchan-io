@@ -4,9 +4,9 @@
 
 # Alan Chan (@alanchan-io)
 
-Independent developer · open-source tools, AI & WebGPU experiments
+マカオの個人開発者 · オープンソース、AIとWebGPUの実験
 
-Python · JavaScript · HTML/CSS · C#
+`Python` `JavaScript` `HTML/CSS` `C#`
 
 ### 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」
 
