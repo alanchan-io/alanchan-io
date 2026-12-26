@@ -434,7 +434,7 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
 # Alan Chan (@alanchan-io)
 
-マカオの個人開発者 · オープンソース、AIとWebGPUの実験
+Independent developer · open-source tools, AI & WebGPU experiments
 
 `Python` `JavaScript` `HTML/CSS` `C#`
 
