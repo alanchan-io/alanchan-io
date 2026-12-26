@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v3.svg" width="640" alt="" />
+<img src="assets/banner-v4.svg" width="640" alt="" />
 
 # Alan Chan (@alanchan-io)
 
