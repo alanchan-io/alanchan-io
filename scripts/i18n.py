@@ -16,37 +16,32 @@ LANG_LABEL = {
 # 自我介绍（四语言）。想改措辞直接改这里，不会被自动生成覆盖。
 INTRO = {
     "zh-cn": (
-        "你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者。已开源 **{repo_count} 个公开项目**，其中包括 **{axima_count} 个 AXIMA 模块**。\n\n"
+        "你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者。已开源 **{repo_count} 个公开项目**。\n\n"
         "我做的东西比较杂：**本地优先的小工具**、**学习类项目**（电子书库、"
-        "中英翻译）、文章记录，以及 **AI 与 WebGPU 方面的实验**（其中包括 Axima 系列——"
-        "上下文压缩、Agent 与 PrismRT 渲染）。\n\n"
+        "中英翻译）、文章记录，以及 **AI 与 WebGPU 方面的实验**。\n\n"
         "我偏爱**零依赖、可离线、多语言界面**的设计，相信工具应当轻量、可靠。"
         "欢迎查看我的全部仓库。"
     ),
     "zh-tw": (
-        "你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者。已開源 **{repo_count} 個公開專案**，其中包括 **{axima_count} 個 AXIMA 模組**。\n\n"
+        "你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者。已開源 **{repo_count} 個公開專案**。\n\n"
         "我做的東西比較雜：**本機優先的小工具**、**學習類項目**（電子書庫、"
-        "中英翻譯）、文章記錄，以及 **AI 與 WebGPU 方面的實驗**（其中包括 Axima 系列——"
-        "脈絡壓縮、Agent 與 PrismRT 渲染）。\n\n"
+        "中英翻譯）、文章記錄，以及 **AI 與 WebGPU 方面的實驗**。\n\n"
         "我偏愛**零依賴、可離線、多語言介面**的設計，相信工具應當輕量、可靠。"
         "歡迎查看我的全部倉庫。"
     ),
     "en": (
         "Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau. I have **{repo_count} public "
-        "open-source projects**, including **{axima_count} AXIMA modules**.\n\n"
+        "open-source projects**.\n\n"
         "My projects are a mix: **local-first small tools**, **learning projects** "
         "(an e-book library, bilingual translation), articles, and "
-        "**AI & WebGPU experiments** — including the Axima series (context "
-        "compression, agents and PrismRT rendering).\n\n"
+        "**AI & WebGPU experiments**.\n\n"
         "I favour **zero-dependency, offline-capable, multi-language** designs and "
         "believe tools should be lightweight and reliable. Feel free to browse all my repos."
     ),
     "ja": (
-        "こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者です。**{repo_count} の公開オープンソースプロジェクト**"
-        "（うち **{axima_count} の AXIMA モジュール**）を公開しています。\n\n"
+        "こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者です。**{repo_count} の公開オープンソースプロジェクト**を公開しています。\n\n"
         "作っているものは様々です。**ローカルファーストな小ツール**、**学習系プロジェクト**"
-        "（電子書庫、日英翻訳）、記事、そして **AI と WebGPU の実験**"
-        "（Axima シリーズを含む——コンテキスト圧縮、エージェント、PrismRT レンダリング）。\n\n"
+        "（電子書庫、日英翻訳）、記事、そして **AI と WebGPU の実験**。\n\n"
         "**依存ゼロ・オフライン対応・多言語 UI** の設計を好み、ツールは軽量で信頼できる"
         "べきだと考えています。全リポジトリもご覧ください。"
     ),
