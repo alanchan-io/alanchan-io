@@ -425,7 +425,7 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
                 f"</details>"
             )
 
-    sep = '\n\n<div align="center">◦</div>\n\n'
+    sep = "\n\n"
     subtitle = i18n.UI["en"]["title"]
 
     return f"""<div align="center">
@@ -452,7 +452,7 @@ Python · JavaScript · HTML/CSS · C#
 
 <div align="center">◦</div>
 
-{sep.join(blocks)}
+{blocks[0]}\n\n<div align="center">◦</div>\n\n{sep.join(blocks[1:])}
 """
 
 

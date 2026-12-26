@@ -49,8 +49,6 @@ Python · JavaScript · HTML/CSS · C#
 
 </details>
 
-<div align="center">◦</div>
-
 <details>
 <summary>English</summary>
 
@@ -63,8 +61,6 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
 
 </details>
-
-<div align="center">◦</div>
 
 <details>
 <summary>日本語</summary>
