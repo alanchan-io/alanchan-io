@@ -450,9 +450,7 @@ Python · JavaScript · HTML/CSS · C#
 
 </div>
 
-<div align="center">◦</div>
-
-{blocks[0]}\n\n<div align="center">◦</div>\n\n{sep.join(blocks[1:])}
+{sep.join(blocks)}
 """
 
 

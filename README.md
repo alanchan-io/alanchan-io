@@ -20,8 +20,6 @@ Python · JavaScript · HTML/CSS · C#
 
 </div>
 
-<div align="center">◦</div>
-
 <a id="en"></a>
 
 ## English
@@ -33,8 +31,6 @@ My projects are a mix: **local-first small tools**, **learning projects** (an e-
 I favour **zero-dependency, offline-capable, multi-language** designs and believe tools should be lightweight and reliable. Feel free to browse all my repos.
 
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
-
-<div align="center">◦</div>
 
 <details>
 <summary>繁體中文</summary>
