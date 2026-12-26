@@ -4,7 +4,7 @@
 新仓库第一次出现时会调用 GitHub Models 自动翻译并写回该文件。
 """
 
-LANGS = ["zh-tw", "zh-cn", "en", "ja"]
+LANGS = ["en", "zh-tw", "zh-cn", "ja"]
 
 LANG_LABEL = {
     "zh-cn": "简体中文",

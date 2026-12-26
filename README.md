@@ -22,9 +22,22 @@ Python · JavaScript · HTML/CSS · C#
 
 <div align="center">◦</div>
 
-<a id="zh-tw"></a>
+<a id="en"></a>
 
-## 繁體中文
+## English
+
+Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau. I have **35 public open-source projects**.
+
+My projects are a mix: **local-first small tools**, **learning projects** (an e-book library, bilingual translation), articles, and **AI & WebGPU experiments**.
+
+I favour **zero-dependency, offline-capable, multi-language** designs and believe tools should be lightweight and reliable. Feel free to browse all my repos.
+
+[View all repositories](https://github.com/alanchan-io?tab=repositories)
+
+<div align="center">◦</div>
+
+<details>
+<summary>繁體中文</summary>
 
 你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者。已開源 **35 個公開專案**。
 
@@ -34,7 +47,7 @@ Python · JavaScript · HTML/CSS · C#
 
 [查看全部開源倉庫](https://github.com/alanchan-io?tab=repositories)
 
-<div align="center">◦</div>
+</details>
 
 <details>
 <summary>简体中文</summary>
@@ -46,19 +59,6 @@ Python · JavaScript · HTML/CSS · C#
 我偏爱**零依赖、可离线、多语言界面**的设计，相信工具应当轻量、可靠。欢迎查看我的全部仓库。
 
 [查看全部开源仓库](https://github.com/alanchan-io?tab=repositories)
-
-</details>
-
-<details>
-<summary>English</summary>
-
-Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau. I have **35 public open-source projects**.
-
-My projects are a mix: **local-first small tools**, **learning projects** (an e-book library, bilingual translation), articles, and **AI & WebGPU experiments**.
-
-I favour **zero-dependency, offline-capable, multi-language** designs and believe tools should be lightweight and reliable. Feel free to browse all my repos.
-
-[View all repositories](https://github.com/alanchan-io?tab=repositories)
 
 </details>
 
