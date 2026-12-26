@@ -414,6 +414,10 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
                 f'<a id="{code}"></a>\n\n'
                 f"## {i18n.LANG_LABEL[code]}\n\n"
                 f"{intro}\n\n"
+                "### Focus\n\n"
+                "- **Local-first tools** — zero-dependency, offline-capable, multi-language\n"
+                "- **AI & WebGPU experiments** — agents, rendering, context engineering\n"
+                "- **Learning tools & articles** — e-book library, bilingual translation, notes\n\n"
                 f"{link}"
             )
         else:
@@ -430,7 +434,7 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
     return f"""<div align="center">
 
-<img src="assets/banner-v2.svg" width="640" alt="" />
+<img src="assets/banner-v3.svg" width="640" alt="" />
 
 # Alan Chan (@alanchan-io)
 
@@ -446,7 +450,7 @@ Independent developer · open-source tools, AI & WebGPU experiments
 
 <sub>― Ryoma Sakamoto</sub>
 
-<a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a>
+<a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a> · <a href="https://alanchan.is-a.dev/bitstudy/">BitStudy</a> · <a href="https://github.com/alanchan-io?tab=repositories">Repositories</a>
 
 </div>
 

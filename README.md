@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v2.svg" width="640" alt="" />
+<img src="assets/banner-v3.svg" width="640" alt="" />
 
 # Alan Chan (@alanchan-io)
 
@@ -16,7 +16,7 @@ Independent developer · open-source tools, AI & WebGPU experiments
 
 <sub>― Ryoma Sakamoto</sub>
 
-<a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a>
+<a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a> · <a href="https://alanchan.is-a.dev/bitstudy/">BitStudy</a> · <a href="https://github.com/alanchan-io?tab=repositories">Repositories</a>
 
 </div>
 
@@ -29,6 +29,12 @@ Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau. I have *
 My projects are a mix: **local-first small tools**, **learning projects** (an e-book library, bilingual translation), articles, and **AI & WebGPU experiments**.
 
 I favour **zero-dependency, offline-capable, multi-language** designs and believe tools should be lightweight and reliable. Feel free to browse all my repos.
+
+### Focus
+
+- **Local-first tools** — zero-dependency, offline-capable, multi-language
+- **AI & WebGPU experiments** — agents, rendering, context engineering
+- **Learning tools & articles** — e-book library, bilingual translation, notes
 
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
 
