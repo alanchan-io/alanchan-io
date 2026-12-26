@@ -430,7 +430,7 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
     return f"""<div align="center">
 
-<img src="assets/banner.svg" width="640" alt="" />
+<img src="assets/banner-v2.svg" width="640" alt="" />
 
 # Alan Chan (@alanchan-io)
 
