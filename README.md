@@ -1,22 +1,26 @@
 <div align="center">
 
+<img src="assets/banner.svg" width="640" alt="" />
+
 # Alan Chan (@alanchan-io)
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
 Python · JavaScript · HTML/CSS · C#
 
-> 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」― 坂本龍馬
->
-> “Let people say whatever they will about me; only I know what I am doing.” ― Ryoma Sakamoto
+### 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」
 
-<a href="#user-content-zh-tw">繁體中文</a> · <a href="#user-content-zh-cn">简体中文</a> · <a href="#user-content-en">English</a> · <a href="#user-content-ja">日本語</a>
+<sub>― 坂本龍馬</sub>
 
-<a href="mailto:38_newel_ditto@icloud.com">38_newel_ditto@icloud.com</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan.is-a.dev/">alanchan.is-a.dev</a>
+“Let people say whatever they will about me; only I know what I am doing.”
+
+<sub>― Ryoma Sakamoto</sub>
+
+<a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a>
 
 </div>
 
----
+<div align="center">◦</div>
 
 <a id="zh-tw"></a>
 
@@ -30,11 +34,10 @@ Python · JavaScript · HTML/CSS · C#
 
 [查看全部開源倉庫](https://github.com/alanchan-io?tab=repositories)
 
----
+<div align="center">◦</div>
 
-<a id="zh-cn"></a>
-
-## 简体中文
+<details>
+<summary>简体中文</summary>
 
 你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者。已开源 **35 个公开项目**。
 
@@ -44,11 +47,12 @@ Python · JavaScript · HTML/CSS · C#
 
 [查看全部开源仓库](https://github.com/alanchan-io?tab=repositories)
 
----
+</details>
 
-<a id="en"></a>
+<div align="center">◦</div>
 
-## English
+<details>
+<summary>English</summary>
 
 Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau. I have **35 public open-source projects**.
 
@@ -58,11 +62,12 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
 
----
+</details>
 
-<a id="ja"></a>
+<div align="center">◦</div>
 
-## 日本語
+<details>
+<summary>日本語</summary>
 
 こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者です。**35 の公開オープンソースプロジェクト**を公開しています。
 
@@ -72,3 +77,4 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 [すべてのリポジトリを見る](https://github.com/alanchan-io?tab=repositories)
 
+</details>

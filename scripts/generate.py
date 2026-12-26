@@ -402,27 +402,35 @@ def sync_translations(repos, descs):
 
 def build_readme(repos, descs, repo_count=0, axima_count=0):
     """极简 profile：引言 + 自我介绍（四语言），不展示精选项目。"""
-    # GitHub 会给 HTML 锚点 id 加上 user-content- 前缀，链接必须照着写
-    nav = " · ".join(
-        f'<a href="#user-content-{code}">{i18n.LANG_LABEL[code]}</a>'
-        for code in i18n.LANGS
-    )
-
     blocks = []
-    for code in i18n.LANGS:
+    for i, code in enumerate(i18n.LANGS):
         ui = i18n.UI[code]
-        blocks.append(
-            f'<a id="{code}"></a>\n\n'
-            f"## {i18n.LANG_LABEL[code]}\n\n"
-            f"{i18n.INTRO[code].format(repo_count=repo_count, axima_count=axima_count)}\n\n"
-            f"[{ui['all_repos']}](https://github.com/{USERNAME}?tab=repositories)"
+        intro = i18n.INTRO[code].format(
+            repo_count=repo_count, axima_count=axima_count
         )
+        link = f"[{ui['all_repos']}](https://github.com/{USERNAME}?tab=repositories)"
+        if i == 0:
+            blocks.append(
+                f'<a id="{code}"></a>\n\n'
+                f"## {i18n.LANG_LABEL[code]}\n\n"
+                f"{intro}\n\n"
+                f"{link}"
+            )
+        else:
+            blocks.append(
+                f"<details>\n"
+                f"<summary>{i18n.LANG_LABEL[code]}</summary>\n\n"
+                f"{intro}\n\n"
+                f"{link}\n\n"
+                f"</details>"
+            )
 
-    sep = "\n\n---\n\n"
+    sep = '\n\n<div align="center">◦</div>\n\n'
     subtitle = i18n.UI["en"]["title"]
-    email = "38_newel_ditto@icloud.com"
 
     return f"""<div align="center">
+
+<img src="assets/banner.svg" width="640" alt="" />
 
 # Alan Chan (@alanchan-io)
 
@@ -430,20 +438,21 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
 Python · JavaScript · HTML/CSS · C#
 
-> 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」― 坂本龍馬
->
-> “Let people say whatever they will about me; only I know what I am doing.” ― Ryoma Sakamoto
+### 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」
 
-{nav}
+<sub>― 坂本龍馬</sub>
 
-<a href="mailto:{email}">{email}</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan.is-a.dev/">alanchan.is-a.dev</a>
+“Let people say whatever they will about me; only I know what I am doing.”
+
+<sub>― Ryoma Sakamoto</sub>
+
+<a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a>
 
 </div>
 
----
+<div align="center">◦</div>
 
 {sep.join(blocks)}
-
 """
 
 
