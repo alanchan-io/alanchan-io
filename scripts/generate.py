@@ -401,40 +401,21 @@ def sync_translations(repos, descs):
 
 
 def build_readme(repos, descs, repo_count=0, axima_count=0):
-    """极简 profile：logo + 自我介绍 + 代表仓库卡片（四语言）。"""
+    """极简 profile：引言 + 自我介绍（四语言），不展示精选项目。"""
     # GitHub 会给 HTML 锚点 id 加上 user-content- 前缀，链接必须照着写
     nav = " · ".join(
         f'<a href="#user-content-{code}">{i18n.LANG_LABEL[code]}</a>'
         for code in i18n.LANGS
     )
 
-    # 按 FEATURED 的顺序排列，并只保留确实抓到的仓库
-    by_name = {r["name"]: r for r in repos}
-    featured = [by_name[n] for n in FEATURED if n in by_name]
-
     blocks = []
     for code in i18n.LANGS:
         ui = i18n.UI[code]
-        cards = []
-        for r in featured:
-            name = r["name"]
-            desc = (descs.get(name) or {}).get(code) or clean_desc(
-                r.get("description")
-            )
-            lang = f"`{r['language']}`" if r.get("language") else "—"
-            cards.append(
-                f"### [{name}]({r['html_url']})\n\n"
-                f"{cell(desc)}\n\n"
-                f"{lang} · [GitHub]({r['html_url']})"
-            )
-
         blocks.append(
             f'<a id="{code}"></a>\n\n'
             f"## {i18n.LANG_LABEL[code]}\n\n"
             f"{i18n.INTRO[code].format(repo_count=repo_count, axima_count=axima_count)}\n\n"
-            f"### <img src=\"assets/logo.png\" width=\"28\" alt=\"AXIMA\" /> {ui['series_label']}\n\n"
-            + "\n\n".join(cards)
-            + f"\n\n[{ui['all_repos']}](https://github.com/{USERNAME}?tab=repositories)"
+            f"[{ui['all_repos']}](https://github.com/{USERNAME}?tab=repositories)"
         )
 
     sep = "\n\n---\n\n"
@@ -447,7 +428,7 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
 {subtitle}
 
-Independent developer · open-source tools · AI & WebGPU experiments · learning projects (incl. Axima)
+Python · JavaScript · HTML/CSS · C#
 
 > 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」― 坂本龍馬
 >
@@ -455,7 +436,7 @@ Independent developer · open-source tools · AI & WebGPU experiments · learnin
 
 {nav}
 
-<a href="mailto:{email}">{email}</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan-io.github.io/">alanchan-io.github.io</a>
+<a href="mailto:{email}">{email}</a> · <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a> · <a href="https://alanchan.is-a.dev/">alanchan.is-a.dev</a>
 
 </div>
 
@@ -463,9 +444,6 @@ Independent developer · open-source tools · AI & WebGPU experiments · learnin
 
 {sep.join(blocks)}
 
----
-
-<sub>{i18n.UI['en']['footer']} · <a href="https://github.com/{USERNAME}/{USERNAME}/actions">Actions</a></sub>
 """
 
 
