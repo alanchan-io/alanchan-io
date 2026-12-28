@@ -401,11 +401,11 @@ def sync_translations(repos, descs):
 
 
 def build_readme(repos, descs, repo_count=0, axima_count=0):
-    """Sticker-collage profile: hero collage, English first, folded languages with images."""
+    """Dark hero collage, Focus cards and gradient panels for dark backgrounds."""
     lang_images = {
-        "zh-tw": "assets/profile-lang-zh-tw.jpg",
-        "zh-cn": "assets/profile-lang-zh-cn.jpg",
-        "ja": "assets/profile-lang-ja.jpg",
+        "zh-tw": "assets/profile-lang-zh-tw.png",
+        "zh-cn": "assets/profile-lang-zh-cn.png",
+        "ja": "assets/profile-lang-ja.png",
     }
     blocks = []
     for i, code in enumerate(i18n.LANGS):
@@ -420,16 +420,17 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
                 f"## {i18n.LANG_LABEL[code]}\n\n"
                 f"{intro}\n\n"
                 "### Focus\n\n"
-                "- **Local-first tools** — zero-dependency, offline-capable, multi-language\n"
-                "- **AI & WebGPU experiments** — agents, rendering, context engineering\n"
-                "- **Learning tools & articles** — e-book library, bilingual translation, notes\n\n"
+                '| <img src="assets/profile-focus-1.png" width="100%" alt="" /> '
+                '| <img src="assets/profile-focus-2.png" width="100%" alt="" /> '
+                '| <img src="assets/profile-focus-3.png" width="100%" alt="" /> |\n'
+                "| :---: | :---: | :---: |\n"
+                "| **Local-first tools**<br><sub>Zero-dependency, offline-capable, multi-language</sub> "
+                "| **AI & WebGPU experiments**<br><sub>Agents, rendering, context engineering</sub> "
+                "| **Learning tools & articles**<br><sub>E-book library, bilingual translation, notes</sub> |\n\n"
                 '<div align="center">\n\n'
-                '<img src="assets/profile-focus.jpg" width="100%" alt="" />\n\n'
+                '<img src="assets/profile-ribbon.png" width="100%" alt="" />\n\n'
                 "</div>\n\n"
-                f"{link}\n\n"
-                '<div align="center">\n\n'
-                '<img src="assets/profile-divider.jpg" width="100%" alt="" />\n\n'
-                "</div>"
+                f"{link}"
             )
         else:
             blocks.append(
@@ -447,7 +448,7 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
     return f"""<div align="center">
 
-<img src="assets/profile-hero.jpg" width="100%" alt="Alan Chan (@alanchan-io)" />
+<img src="assets/profile-hero.png" width="100%" alt="Alan Chan (@alanchan-io)" />
 
 # Alan Chan (@alanchan-io)
 
@@ -465,9 +466,7 @@ Independent developer · open-source tools, AI & WebGPU experiments
 
 <div align="center">
 
-<img src="assets/profile-bottom.jpg" width="100%" alt="" />
-
-<sub>TEA TIME AFTER SCHOOL · SUMMER BREEZE</sub>
+<img src="assets/profile-footer.png" width="100%" alt="" />
 
 </div>
 """
