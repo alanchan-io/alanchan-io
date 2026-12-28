@@ -1,20 +1,14 @@
 <div align="center">
 
-<img src="assets/banner-v4.svg" width="640" alt="" />
+<img src="assets/profile-hero.jpg" width="100%" alt="Alan Chan (@alanchan-io)" />
 
 # Alan Chan (@alanchan-io)
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
+♪ TEA TIME · ★ MUSIC · ☁ SUMMER · ♥ CAKE · SEA · GUITAR
+
 `Python` `JavaScript` `HTML/CSS` `C#`
-
-### 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」
-
-<sub>― 坂本龍馬</sub>
-
-“Let people say whatever they will about me; only I know what I am doing.”
-
-<sub>― Ryoma Sakamoto</sub>
 
 <a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a> · <a href="https://alanchan.is-a.dev/bitstudy/">BitStudy</a> · <a href="https://github.com/alanchan-io?tab=repositories">Repositories</a>
 
@@ -36,7 +30,19 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 - **AI & WebGPU experiments** — agents, rendering, context engineering
 - **Learning tools & articles** — e-book library, bilingual translation, notes
 
+<div align="center">
+
+<img src="assets/profile-focus.jpg" width="100%" alt="" />
+
+</div>
+
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
+
+<div align="center">
+
+<img src="assets/profile-divider.jpg" width="100%" alt="" />
+
+</div>
 
 <details>
 <summary>繁體中文</summary>
@@ -46,6 +52,12 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 我做的東西比較雜：**本機優先的小工具**、**學習類項目**（電子書庫、中英翻譯）、文章記錄，以及 **AI 與 WebGPU 方面的實驗**。
 
 我偏愛**零依賴、可離線、多語言介面**的設計，相信工具應當輕量、可靠。歡迎查看我的全部倉庫。
+
+<div align="center">
+
+<img src="assets/profile-lang-zh-tw.jpg" width="100%" alt="" />
+
+</div>
 
 [查看全部開源倉庫](https://github.com/alanchan-io?tab=repositories)
 
@@ -60,6 +72,12 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 我偏爱**零依赖、可离线、多语言界面**的设计，相信工具应当轻量、可靠。欢迎查看我的全部仓库。
 
+<div align="center">
+
+<img src="assets/profile-lang-zh-cn.jpg" width="100%" alt="" />
+
+</div>
+
 [查看全部开源仓库](https://github.com/alanchan-io?tab=repositories)
 
 </details>
@@ -73,6 +91,20 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 **依存ゼロ・オフライン対応・多言語 UI** の設計を好み、ツールは軽量で信頼できるべきだと考えています。全リポジトリもご覧ください。
 
+<div align="center">
+
+<img src="assets/profile-lang-ja.jpg" width="100%" alt="" />
+
+</div>
+
 [すべてのリポジトリを見る](https://github.com/alanchan-io?tab=repositories)
 
 </details>
+
+<div align="center">
+
+<img src="assets/profile-bottom.jpg" width="100%" alt="" />
+
+<sub>TEA TIME AFTER SCHOOL · SUMMER BREEZE</sub>
+
+</div>
