@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-hero.jpg" width="100%" alt="Alan Chan (@alanchan-io)" />
+<img src="assets/profile-hero.png" width="100%" alt="Alan Chan (@alanchan-io)" />
 
 # Alan Chan (@alanchan-io)
 
@@ -26,23 +26,17 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 ### Focus
 
-- **Local-first tools** — zero-dependency, offline-capable, multi-language
-- **AI & WebGPU experiments** — agents, rendering, context engineering
-- **Learning tools & articles** — e-book library, bilingual translation, notes
+| <img src="assets/profile-focus-1.png" width="100%" alt="" /> | <img src="assets/profile-focus-2.png" width="100%" alt="" /> | <img src="assets/profile-focus-3.png" width="100%" alt="" /> |
+| :---: | :---: | :---: |
+| **Local-first tools**<br><sub>Zero-dependency, offline-capable, multi-language</sub> | **AI & WebGPU experiments**<br><sub>Agents, rendering, context engineering</sub> | **Learning tools & articles**<br><sub>E-book library, bilingual translation, notes</sub> |
 
 <div align="center">
 
-<img src="assets/profile-focus.jpg" width="100%" alt="" />
+<img src="assets/profile-ribbon.png" width="100%" alt="" />
 
 </div>
 
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
-
-<div align="center">
-
-<img src="assets/profile-divider.jpg" width="100%" alt="" />
-
-</div>
 
 <details>
 <summary>繁體中文</summary>
@@ -55,7 +49,7 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 <div align="center">
 
-<img src="assets/profile-lang-zh-tw.jpg" width="100%" alt="" />
+<img src="assets/profile-lang-zh-tw.png" width="100%" alt="" />
 
 </div>
 
@@ -74,7 +68,7 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 <div align="center">
 
-<img src="assets/profile-lang-zh-cn.jpg" width="100%" alt="" />
+<img src="assets/profile-lang-zh-cn.png" width="100%" alt="" />
 
 </div>
 
@@ -93,7 +87,7 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 <div align="center">
 
-<img src="assets/profile-lang-ja.jpg" width="100%" alt="" />
+<img src="assets/profile-lang-ja.png" width="100%" alt="" />
 
 </div>
 
@@ -103,8 +97,6 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 <div align="center">
 
-<img src="assets/profile-bottom.jpg" width="100%" alt="" />
-
-<sub>TEA TIME AFTER SCHOOL · SUMMER BREEZE</sub>
+<img src="assets/profile-footer.png" width="100%" alt="" />
 
 </div>
