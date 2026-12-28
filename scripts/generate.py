@@ -401,7 +401,12 @@ def sync_translations(repos, descs):
 
 
 def build_readme(repos, descs, repo_count=0, axima_count=0):
-    """极简 profile：引言 + 自我介绍（四语言），不展示精选项目。"""
+    """Sticker-collage profile: hero collage, English first, folded languages with images."""
+    lang_images = {
+        "zh-tw": "assets/profile-lang-zh-tw.jpg",
+        "zh-cn": "assets/profile-lang-zh-cn.jpg",
+        "ja": "assets/profile-lang-ja.jpg",
+    }
     blocks = []
     for i, code in enumerate(i18n.LANGS):
         ui = i18n.UI[code]
@@ -418,43 +423,53 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
                 "- **Local-first tools** — zero-dependency, offline-capable, multi-language\n"
                 "- **AI & WebGPU experiments** — agents, rendering, context engineering\n"
                 "- **Learning tools & articles** — e-book library, bilingual translation, notes\n\n"
-                f"{link}"
+                '<div align="center">\n\n'
+                '<img src="assets/profile-focus.jpg" width="100%" alt="" />\n\n'
+                "</div>\n\n"
+                f"{link}\n\n"
+                '<div align="center">\n\n'
+                '<img src="assets/profile-divider.jpg" width="100%" alt="" />\n\n'
+                "</div>"
             )
         else:
             blocks.append(
                 f"<details>\n"
                 f"<summary>{i18n.LANG_LABEL[code]}</summary>\n\n"
                 f"{intro}\n\n"
+                '<div align="center">\n\n'
+                f'<img src="{lang_images[code]}" width="100%" alt="" />\n\n'
+                "</div>\n\n"
                 f"{link}\n\n"
                 f"</details>"
             )
 
     sep = "\n\n"
-    subtitle = i18n.UI["en"]["title"]
 
     return f"""<div align="center">
 
-<img src="assets/banner-v4.svg" width="640" alt="" />
+<img src="assets/profile-hero.jpg" width="100%" alt="Alan Chan (@alanchan-io)" />
 
 # Alan Chan (@alanchan-io)
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
+♪ TEA TIME · ★ MUSIC · ☁ SUMMER · ♥ CAKE · SEA · GUITAR
+
 `Python` `JavaScript` `HTML/CSS` `C#`
-
-### 「世の人は我を何とも言わば言え、我が成す事は我のみぞ知る。」
-
-<sub>― 坂本龍馬</sub>
-
-“Let people say whatever they will about me; only I know what I am doing.”
-
-<sub>― Ryoma Sakamoto</sub>
 
 <a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a> · <a href="https://alanchan.is-a.dev/bitstudy/">BitStudy</a> · <a href="https://github.com/alanchan-io?tab=repositories">Repositories</a>
 
 </div>
 
 {sep.join(blocks)}
+
+<div align="center">
+
+<img src="assets/profile-bottom.jpg" width="100%" alt="" />
+
+<sub>TEA TIME AFTER SCHOOL · SUMMER BREEZE</sub>
+
+</div>
 """
 
 
