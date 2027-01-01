@@ -401,12 +401,7 @@ def sync_translations(repos, descs):
 
 
 def build_readme(repos, descs, repo_count=0, axima_count=0):
-    """Dark hero collage, Focus cards and gradient panels for dark backgrounds."""
-    lang_images = {
-        "zh-tw": "assets/profile-lang-zh-tw.png",
-        "zh-cn": "assets/profile-lang-zh-cn.png",
-        "ja": "assets/profile-lang-ja.png",
-    }
+    """Single dark hero collage; everything below it is text only."""
     blocks = []
     for i, code in enumerate(i18n.LANGS):
         ui = i18n.UI[code]
@@ -420,16 +415,16 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
                 f"## {i18n.LANG_LABEL[code]}\n\n"
                 f"{intro}\n\n"
                 "### Focus\n\n"
-                '| <img src="assets/profile-focus-1.png" width="100%" alt="" /> '
-                '| <img src="assets/profile-focus-2.png" width="100%" alt="" /> '
-                '| <img src="assets/profile-focus-3.png" width="100%" alt="" /> |\n'
+                "| **Local-first tools** | **AI & WebGPU experiments** "
+                "| **Learning tools & articles** |\n"
                 "| :---: | :---: | :---: |\n"
-                "| **Local-first tools**<br><sub>Zero-dependency, offline-capable, multi-language</sub> "
-                "| **AI & WebGPU experiments**<br><sub>Agents, rendering, context engineering</sub> "
-                "| **Learning tools & articles**<br><sub>E-book library, bilingual translation, notes</sub> |\n\n"
-                '<div align="center">\n\n'
-                '<img src="assets/profile-ribbon.png" width="100%" alt="" />\n\n'
-                "</div>\n\n"
+                "| <sub>Zero-dependency, offline-capable, multi-language</sub> "
+                "| <sub>Agents, rendering, context engineering</sub> "
+                "| <sub>E-book library, bilingual translation, notes</sub> |\n\n"
+                "### BitStudy\n\n"
+                "**[BitStudy](https://alanchan.is-a.dev/bitstudy/)** — "
+                "29 free IT textbooks in four languages, levels L1–L4, "
+                "with learning paths and quizzes. No sign-up needed.\n\n"
                 f"{link}"
             )
         else:
@@ -437,9 +432,6 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
                 f"<details>\n"
                 f"<summary>{i18n.LANG_LABEL[code]}</summary>\n\n"
                 f"{intro}\n\n"
-                '<div align="center">\n\n'
-                f'<img src="{lang_images[code]}" width="100%" alt="" />\n\n'
-                "</div>\n\n"
                 f"{link}\n\n"
                 f"</details>"
             )
@@ -463,12 +455,6 @@ Independent developer · open-source tools, AI & WebGPU experiments
 </div>
 
 {sep.join(blocks)}
-
-<div align="center">
-
-<img src="assets/profile-footer.png" width="100%" alt="" />
-
-</div>
 """
 
 

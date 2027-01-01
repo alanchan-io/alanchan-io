@@ -26,15 +26,13 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 ### Focus
 
-| <img src="assets/profile-focus-1.png" width="100%" alt="" /> | <img src="assets/profile-focus-2.png" width="100%" alt="" /> | <img src="assets/profile-focus-3.png" width="100%" alt="" /> |
+| **Local-first tools** | **AI & WebGPU experiments** | **Learning tools & articles** |
 | :---: | :---: | :---: |
-| **Local-first tools**<br><sub>Zero-dependency, offline-capable, multi-language</sub> | **AI & WebGPU experiments**<br><sub>Agents, rendering, context engineering</sub> | **Learning tools & articles**<br><sub>E-book library, bilingual translation, notes</sub> |
+| <sub>Zero-dependency, offline-capable, multi-language</sub> | <sub>Agents, rendering, context engineering</sub> | <sub>E-book library, bilingual translation, notes</sub> |
 
-<div align="center">
+### BitStudy
 
-<img src="assets/profile-ribbon.png" width="100%" alt="" />
-
-</div>
+**[BitStudy](https://alanchan.is-a.dev/bitstudy/)** — 29 free IT textbooks in four languages, levels L1–L4, with learning paths and quizzes. No sign-up needed.
 
 [View all repositories](https://github.com/alanchan-io?tab=repositories)
 
@@ -46,12 +44,6 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 我做的東西比較雜：**本機優先的小工具**、**學習類項目**（電子書庫、中英翻譯）、文章記錄，以及 **AI 與 WebGPU 方面的實驗**。
 
 我偏愛**零依賴、可離線、多語言介面**的設計，相信工具應當輕量、可靠。歡迎查看我的全部倉庫。
-
-<div align="center">
-
-<img src="assets/profile-lang-zh-tw.png" width="100%" alt="" />
-
-</div>
 
 [查看全部開源倉庫](https://github.com/alanchan-io?tab=repositories)
 
@@ -66,12 +58,6 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 我偏爱**零依赖、可离线、多语言界面**的设计，相信工具应当轻量、可靠。欢迎查看我的全部仓库。
 
-<div align="center">
-
-<img src="assets/profile-lang-zh-cn.png" width="100%" alt="" />
-
-</div>
-
 [查看全部开源仓库](https://github.com/alanchan-io?tab=repositories)
 
 </details>
@@ -81,22 +67,10 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 
 こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者です。**37 の公開オープンソースプロジェクト**を公開しています。
 
-作っているものは様々です。**ローカルファーストな小ツール**、**学習系プロジェクト**（電子書庫、日英翻訳）、記事、そして **AI と WebGPU の実験**。
+作っているものは様々です。**ローカルファーストな小ツール**、**学習系プロジェクト**（電子書庫、中英翻訳）、記事、そして **AI と WebGPU の実験**。
 
 **依存ゼロ・オフライン対応・多言語 UI** の設計を好み、ツールは軽量で信頼できるべきだと考えています。全リポジトリもご覧ください。
-
-<div align="center">
-
-<img src="assets/profile-lang-ja.png" width="100%" alt="" />
-
-</div>
 
 [すべてのリポジトリを見る](https://github.com/alanchan-io?tab=repositories)
 
 </details>
-
-<div align="center">
-
-<img src="assets/profile-footer.png" width="100%" alt="" />
-
-</div>
