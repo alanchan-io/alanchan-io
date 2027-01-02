@@ -116,11 +116,11 @@
     "_draft": true
   },
   "bitstudy": {
-    "zh-cn": "位元书房 BitStudy — 开放的信息技术电子书库：Python 入门／进阶，四语（繁中・简中・英文・日文），L1–L4。",
-    "zh-tw": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
-    "en": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
-    "ja": "位元書房 BitStudy — 公開の情報技術電子書庫：Python 入門／進階，四言語（繁体中国語・簡体中国語・英語・日本語），L1–L4。",
-    "_source": "位元書房 BitStudy — 開放的資訊科技電子書庫：Python 入門／進階，四語（繁中・簡中・英文・日文），L1–L4。",
+    "en": "BitStudy — a free IT e-book library in four languages (Traditional Chinese, Simplified Chinese, English, Japanese), levels L1–L4, with learning paths and quizzes. No sign-up needed.",
+    "zh-tw": "BitStudy — 一個免費的IT電子書庫，提供四種語言（繁體中文、簡體中文、英文、日文），分為L1–L4等級，附有學習路徑與測驗。無需註冊。",
+    "zh-cn": "Bit",
+    "ja": "BitStudy — 無料のIT電子書籍ライブラリ、4言語（繁体字中国語、簡体字中国語、英語、日本語）、レベルL1～L4、学習パスとクイズ付き。登録不要。",
+    "_source": "BitStudy — a free IT e-book library in four languages (Traditional Chinese, Simplified Chinese, English, Japanese), levels L1–L4, with learning paths and quizzes. No sign-up needed.",
     "_draft": true
   },
   "LocalMetaClean": {

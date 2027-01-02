@@ -6,6 +6,7 @@
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
+♪ TEA TIME · ★ MUSIC · ☁ SUMMER · ♥ CAKE · SEA · GUITAR
 
 `Python` `JavaScript` `HTML/CSS` `C#`
 
