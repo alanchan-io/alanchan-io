@@ -6,8 +6,6 @@
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
-♪ TEA TIME · ★ MUSIC · ☁ SUMMER · ♥ CAKE · SEA · GUITAR
-
 `Python` `JavaScript` `HTML/CSS` `C#`
 
 <a href="https://alanchan.is-a.dev/">Website</a> · <a href="mailto:alanchan-io@muse.ai">Email</a> · <a href="https://x.com/alanchan_io">X</a> · <a href="https://alanchan.is-a.dev/bitstudy/">BitStudy</a> · <a href="https://github.com/alanchan-io?tab=repositories">Repositories</a>
