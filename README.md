@@ -1,6 +1,6 @@
 <div align="center">
 
-# Alan Chan (@alanchan-io) | 14 9thgrafe
+# Alan Chan (@alanchan-io) | 14 9th grafe
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
