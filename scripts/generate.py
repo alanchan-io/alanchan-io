@@ -440,13 +440,13 @@ def build_readme(repos, descs, repo_count=0, axima_count=0):
 
     return f"""<div align="center">
 
-<img src="assets/profile-hero.png" width="100%" alt="Alan Chan (@alanchan-io)" />
 
-# Alan Chan (@alanchan-io)
+
+# Alan Chan (@alanchan-io) | 14 · 9th grade
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
-♪ TEA TIME · ★ MUSIC · ☁ SUMMER · ♥ CAKE · SEA · GUITAR
+
 
 `Python` `JavaScript` `HTML/CSS` `C#`
 
@@ -470,7 +470,7 @@ def main():
         and not r.get("private")
         and r["name"].lower() not in EXCLUDE
     ]
-    repo_count = len(public_repos)
+    repo_count = sum(1 for r in all_repos if not r["fork"] and not r.get("private"))
     axima_count = sum(
         1 for r in public_repos if r["name"].lower().startswith("axima")
     )
