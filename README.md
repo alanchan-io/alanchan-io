@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/profile-hero.png" width="100%" alt="Alan Chan (@alanchan-io)" />
 
-# Alan Chan (@alanchan-io)
+
+# Alan Chan (@alanchan-io) | 14 · 9th grade
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
-♪ TEA TIME · ★ MUSIC · ☁ SUMMER · ♥ CAKE · SEA · GUITAR
+
 
 `Python` `JavaScript` `HTML/CSS` `C#`
 
@@ -18,7 +18,7 @@ Independent developer · open-source tools, AI & WebGPU experiments
 
 ## English
 
-Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau. I have **37 public open-source projects**.
+Hi, I'm Alan Chan (@alanchan-io) — an independent developer in Macau. I have **43 public open-source projects**.
 
 My projects are a mix: **local-first small tools**, **learning projects** (an e-book library, bilingual translation), articles, and **AI & WebGPU experiments**.
 
@@ -39,7 +39,7 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 <details>
 <summary>繁體中文</summary>
 
-你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者。已開源 **37 個公開專案**。
+你好，我是 Alan Chan（@alanchan-io），澳門的獨立開發者。已開源 **43 個公開專案**。
 
 我做的東西比較雜：**本機優先的小工具**、**學習類項目**（電子書庫、中英翻譯）、文章記錄，以及 **AI 與 WebGPU 方面的實驗**。
 
@@ -52,7 +52,7 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 <details>
 <summary>简体中文</summary>
 
-你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者。已开源 **37 个公开项目**。
+你好，我是 Alan Chan（@alanchan-io），澳门的独立开发者。已开源 **43 个公开项目**。
 
 我做的东西比较杂：**本地优先的小工具**、**学习类项目**（电子书库、中英翻译）、文章记录，以及 **AI 与 WebGPU 方面的实验**。
 
@@ -65,7 +65,7 @@ I favour **zero-dependency, offline-capable, multi-language** designs and believ
 <details>
 <summary>日本語</summary>
 
-こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者です。**37 の公開オープンソースプロジェクト**を公開しています。
+こんにちは、Alan Chan（@alanchan-io）です。マカオの個人開発者です。**43 の公開オープンソースプロジェクト**を公開しています。
 
 作っているものは様々です。**ローカルファーストな小ツール**、**学習系プロジェクト**（電子書庫、中英翻訳）、記事、そして **AI と WebGPU の実験**。
 
