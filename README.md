@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-hero.png" width="100%" alt="Alan Chan (@alanchan-io)" />
-
-# Alan Chan (@alanchan-io)
+# Alan Chan (@alanchan-io) | 14 9thgrafe
 
 Independent developer · open-source tools, AI & WebGPU experiments
 
